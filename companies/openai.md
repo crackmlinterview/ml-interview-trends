@@ -76,7 +76,7 @@ Full list with filters: [OpenAI on Crack ML Interview](https://crackmlinterview.
 | [Design a URL Shortener](https://crackmlinterview.com/problems/929d4d6d-bb74-4332-ab37-46caeebbfd78/design-a-url-shortener) | System Design | ★★★☆☆ | 2026-01 |
 | [Crossword Puzzle Solver](https://crackmlinterview.com/problems/0dfb3f9c-842a-4ce0-bd94-bc5f630ee9d4/crossword-puzzle-solver) | System Design | ★★★★☆ | 2026-01 |
 | [Implement a Unix-like `cd` Command (with Symlink Follow-up)](https://crackmlinterview.com/problems/b6766d72-5c1e-49bb-a730-f519b2bbe5a6/implement-a-unix-like-cd-command-with-symlink-follow-up) | Coding | ★★★★☆ | 2025-12 |
-| [Applied Stats: Distributed Averaging Under Noisy Communication](https://crackmlinterview.com/problems/35d19913-83df-4fd5-a270-be69ee6e6e6b/applied-stats-distributed-averaging-under-noisy-communicatio) | Machine Learning | ★★★★☆ | 2025-12 |
+| [Applied Stats: Distributed Averaging Under Noisy Communication](https://crackmlinterview.com/problems/35d19913-83df-4fd5-a270-be69ee6e6e6b/applied-stats-distributed-averaging-under-noisy-communicatio) | Machine Learning | ★★★☆☆ | 2025-12 |
 | [OpenSheet: Spreadsheet with Cell Dependencies](https://crackmlinterview.com/problems/821cf3e6-cae1-4ad3-bbdd-1d465fcde686/opensheet-spreadsheet-with-cell-dependencies) | Coding | ★★★☆☆ | 2025-11 |
 | [Count and Map a Machine Tree by Message Passing](https://crackmlinterview.com/problems/dd39a065-f76a-48fb-962e-e9fbd8c17dac/count-and-map-a-machine-tree-by-message-passing) | Coding | ★★★☆☆ | 2025-11 |
 | [IPv4 Iterators and CIDR Blocks](https://crackmlinterview.com/problems/6c4ab027-2f54-4223-b2c1-018296ae7910/ipv4-iterators-and-cidr-blocks) | Coding | ★★★☆☆ | 2025-11 |

@@ -486,7 +486,7 @@ Full list with filters: [Amazon on Crack ML Interview](https://crackmlinterview.
 | [Minimum Replacements to Make Array Contiguous](https://crackmlinterview.com/problems/89dda995-b328-4fb5-88f8-9e03abd1a32a/minimum-replacements-to-make-array-contiguous) | Coding | ★★★☆☆ | 2026-04 |
 | [Get Nested Object Value by Path String](https://crackmlinterview.com/problems/6bbeefb0-d070-4c7d-acc1-e5ca4960395b/get-nested-object-value-by-path-string) | Coding | ★★★☆☆ | 2026-04 |
 | [Design a Credit Card System](https://crackmlinterview.com/problems/436ab1be-0e30-400b-b428-8ebf81391e4f/design-a-credit-card-system) | System Design | ★★★★☆ | 2026-04 |
-| [RLHF: PPO vs GRPO vs GSPO](https://crackmlinterview.com/problems/a94dd9b9-80e3-4976-8a95-693eb402aca5/rlhf-ppo-vs-grpo-vs-gspo) | Machine Learning | ★★★★★ | 2026-03 |
+| [RLHF: PPO vs GRPO vs GSPO](https://crackmlinterview.com/problems/a94dd9b9-80e3-4976-8a95-693eb402aca5/rlhf-ppo-vs-grpo-vs-gspo) | Machine Learning | ★★★★☆ | 2026-03 |
 | [LoRA and PEFT Variants](https://crackmlinterview.com/problems/24844584-af40-4742-9b6d-351b7f1140fc/lora-and-peft-variants) | Machine Learning | ★★★☆☆ | 2026-03 |
 | [Log Aggregation and Group-By](https://crackmlinterview.com/problems/3c8425f7-cd14-41d0-9a6b-cf772e620c5c/log-aggregation-and-group-by) | Coding | ★★★☆☆ | 2026-03 |
 | [Minimum Range-Add Ops to Make Array Non-Decreasing](https://crackmlinterview.com/problems/f8b38db6-0179-4a32-8a44-3ac12482a2f3/minimum-range-add-ops-to-make-array-non-decreasing) | Coding | ★★★☆☆ | 2026-03 |

@@ -29,7 +29,7 @@ Full list with filters: [Uber on Crack ML Interview](https://crackmlinterview.co
 | [Count Ball Clusters on a Grid](https://crackmlinterview.com/problems/cb4306e6-9aa1-4fa0-bc3a-7be75f7ce83a/count-ball-clusters-on-a-grid) | Coding | ★★★☆☆ | 2026-07 |
 | [Exclusive Time of Functions](https://crackmlinterview.com/problems/b09eee9a-2985-4b82-a558-155a78e96c91/exclusive-time-of-functions) | Coding | ★★★☆☆ | 2026-07 |
 | [Experiment Design: Switchback and CI Interpretation](https://crackmlinterview.com/problems/ae94d55b-a5c6-4fc1-a842-ec8e72b19bfd/experiment-design-switchback-and-ci-interpretation) | Machine Learning | ★★★★☆ | 2026-07 |
-| [Number of Ways to Earn Points](https://crackmlinterview.com/problems/9c616886-6f3f-449f-8816-6679506b6386/number-of-ways-to-earn-points) | Coding | ★★★☆☆ | 2026-07 |
+| [Ways to Reach an Exact Score](https://crackmlinterview.com/problems/9c616886-6f3f-449f-8816-6679506b6386/ways-to-reach-an-exact-score) | Coding | ★★★☆☆ | 2026-07 |
 | [Rotate a Square Matrix In Place](https://crackmlinterview.com/problems/917acd92-b6bf-45e9-ad6c-fddd944d642f/rotate-a-square-matrix-in-place) | Coding | ★★★☆☆ | 2026-07 |
 | [Design an Expiring Counter with Sliding Window](https://crackmlinterview.com/problems/6a65e524-d831-46ee-af17-e0f301939890/design-an-expiring-counter-with-sliding-window) | Coding | ★★★☆☆ | 2026-07 |
 | [Onsite BQ + Hiring Manager Project Deep-Dive](https://crackmlinterview.com/problems/b8f6a22f-2b11-4e81-ac78-afef929bd8d4/onsite-bq-hiring-manager-project-deep-dive) | Behavioral | ★★★☆☆ | 2026-06 |
@@ -81,7 +81,7 @@ Full list with filters: [Uber on Crack ML Interview](https://crackmlinterview.co
 | [Palindrome Ancestor Path Queries](https://crackmlinterview.com/problems/fd264c27-cd7c-4b52-9cde-99dc91a94c65/palindrome-ancestor-path-queries) | Coding | ★★★★☆ | 2026-03 |
 | [Customer Revenue and Referral Tracking](https://crackmlinterview.com/problems/db75aa28-c8f0-415f-bf5b-dd9fbca7780e/customer-revenue-and-referral-tracking) | Coding | ★★★☆☆ | 2026-03 |
 | [Checking Existence of Edge Length Limited Paths](https://crackmlinterview.com/problems/9cf803c9-c5af-473b-a62b-ea928d5788f0/checking-existence-of-edge-length-limited-paths) | Coding | ★★★☆☆ | 2026-03 |
-| [Vertical Order Traversal of a Binary Tree](https://crackmlinterview.com/problems/ea2e1e5c-5e83-472c-b562-a3d6b91225cf/vertical-order-traversal-of-a-binary-tree) | Coding | ★★★★☆ | 2026-03 |
+| [Group Binary Tree Nodes by Column](https://crackmlinterview.com/problems/ea2e1e5c-5e83-472c-b562-a3d6b91225cf/group-binary-tree-nodes-by-column) | Coding | ★★★★☆ | 2026-03 |
 | [Ordered Squares of a Sorted List](https://crackmlinterview.com/problems/893ccd69-8e04-45fa-a452-29a844c49aea/ordered-squares-of-a-sorted-list) | Coding | ★★☆☆☆ | 2026-03 |
 | [Design a Time-Based Key-Value Store](https://crackmlinterview.com/problems/a861d16e-896e-4801-8b00-46c90a23e9c2/design-a-time-based-key-value-store) | Coding | ★★★☆☆ | 2026-03 |
 | [Stock Price Alert Notification System](https://crackmlinterview.com/problems/3c128d60-fe9f-4228-9669-ec3511938ba4/stock-price-alert-notification-system) | System Design | ★★★★☆ | 2026-03 |

@@ -75,7 +75,7 @@ Full list with filters: [Snowflake on Crack ML Interview](https://crackmlintervi
 | [Recipe as Contiguous Ingredient Subsequence](https://crackmlinterview.com/problems/b1ea14df-05a5-43a1-97e6-8a6e5188f992/recipe-as-contiguous-ingredient-subsequence) | Coding | ★★★★☆ | 2026-01 |
 | [Single Query Type, Max Revenue in K Minutes](https://crackmlinterview.com/problems/269f78de-afea-493d-9785-67fd47b5fe2c/single-query-type-max-revenue-in-k-minutes) | Coding | ★★☆☆☆ | 2026-01 |
 | [Maximum Profit in Job Scheduling](https://crackmlinterview.com/problems/f65e5f0e-3d73-44fb-a971-de83c7d3ee84/maximum-profit-in-job-scheduling) | Coding | ★★★★☆ | 2026-01 |
-| [Find Median from a Data Stream](https://crackmlinterview.com/problems/e5aa00dc-1aa7-447c-8eca-016fd773d45b/find-median-from-a-data-stream) | Coding | ★★★★☆ | 2026-01 |
+| [Running Median of an Integer Stream](https://crackmlinterview.com/problems/e5aa00dc-1aa7-447c-8eca-016fd773d45b/running-median-of-an-integer-stream) | Coding | ★★★★☆ | 2026-01 |
 | [Distance to the Nearest Zero in a Binary Grid](https://crackmlinterview.com/problems/96783161-6d0f-4a6e-973e-c549e49e9f03/distance-to-the-nearest-zero-in-a-binary-grid) | Coding | ★★★☆☆ | 2025-12 |
 | [Design an ACL Authorization Service](https://crackmlinterview.com/problems/2c303e45-ef3d-44d7-8239-a4a782079dc3/design-an-acl-authorization-service) | System Design | ★★★★☆ | 2025-12 |
 | [In-Memory File System](https://crackmlinterview.com/problems/29b24d65-742f-4014-b10d-fd3041664512/in-memory-file-system) | Coding | ★★★★☆ | 2025-12 |

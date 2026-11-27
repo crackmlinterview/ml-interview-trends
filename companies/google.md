@@ -82,7 +82,7 @@ Full list with filters: [Google on Crack ML Interview](https://crackmlinterview.
 | [Stuck Keyboard / Jammed String Matching](https://crackmlinterview.com/problems/388f27ac-5b35-415f-b2d8-d75e967d8965/stuck-keyboard-jammed-string-matching) | Coding | ★★★☆☆ | 2026-07 |
 | [Maintain Manager/Peer Relationships and Answer Queries](https://crackmlinterview.com/problems/2adfbd17-c1ae-405b-af91-eed57267e8c5/maintain-managerpeer-relationships-and-answer-queries) | Coding | ★★★☆☆ | 2026-07 |
 | [Pack Triplets on a Conveyor Belt](https://crackmlinterview.com/problems/24bb4fc6-c18b-4026-b976-de923767a6ec/pack-triplets-on-a-conveyor-belt) | Coding | ★★★☆☆ | 2026-07 |
-| [Count Square Submatrices with All Ones](https://crackmlinterview.com/problems/21a0e032-7e06-491f-9555-f5515a866acb/count-square-submatrices-with-all-ones) | Coding | ★★★☆☆ | 2026-07 |
+| [All-Ones Squares in a Binary Grid](https://crackmlinterview.com/problems/21a0e032-7e06-491f-9555-f5515a866acb/all-ones-squares-in-a-binary-grid) | Coding | ★★★☆☆ | 2026-07 |
 | [Do Two Individuals Share a Common Ancestor?](https://crackmlinterview.com/problems/1e8bc73d-19a2-4ba6-a08c-c28b91ec467c/do-two-individuals-share-a-common-ancestor) | Coding | ★★☆☆☆ | 2026-07 |
 | [Longest Increasing Subarray After Changing One Element](https://crackmlinterview.com/problems/1c8ceb17-80dc-41ae-99d9-06d1db055b8f/longest-increasing-subarray-after-changing-one-element) | Coding | ★★★☆☆ | 2026-07 |
 | [Maximum Contiguous Subarray Sum](https://crackmlinterview.com/problems/0ce4d00a-9060-456a-a0fc-42d37b0ec80c/maximum-contiguous-subarray-sum) | Coding | ★★★☆☆ | 2026-07 |

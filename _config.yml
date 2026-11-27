@@ -1,0 +1,20 @@
+title: ML Interview Trends
+description: What ML, AI and software engineering interviews are asking, counted week by week from real interview reports.
+url: https://crackmlinterview.github.io
+baseurl: /ml-interview-trends
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-relative-links
+  - jekyll-readme-index
+  - jekyll-optional-front-matter
+  - jekyll-titles-from-headings
+  - jekyll-seo-tag
+  - jekyll-sitemap
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - .research
+  - build.py
+  - check_links.py
+  - data/fde_free.json

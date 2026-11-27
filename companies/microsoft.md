@@ -57,7 +57,7 @@ Full list with filters: [Microsoft on Crack ML Interview](https://crackmlintervi
 | [In-Place Sub-Matrix Move with Overlap](https://crackmlinterview.com/problems/392c6213-7a1d-40e5-bfda-5f0c269bec1d/in-place-sub-matrix-move-with-overlap) | Coding | ★★★☆☆ | 2026-04 |
 | [Balanced Permutation Prefix Check](https://crackmlinterview.com/problems/6392f81c-1a26-4e2f-8a41-c93ba831b36e/balanced-permutation-prefix-check) | Coding | ★★★☆☆ | 2026-03 |
 | [Count Positive Pairs with 1/x + 1/y = 1/N](https://crackmlinterview.com/problems/1ec907fb-38da-4907-a472-3572a8c212af/count-positive-pairs-with-1x-1y-1n) | Coding | ★★★☆☆ | 2026-03 |
-| [In-Memory KV Store with Snapshot Versions](https://crackmlinterview.com/problems/ec681009-7d03-4d45-b048-6d44a9b5bf63/in-memory-kv-store-with-snapshot-versions) | Coding | ★★★★★ | 2026-03 |
+| [In-Memory KV Store with Snapshot Versions](https://crackmlinterview.com/problems/ec681009-7d03-4d45-b048-6d44a9b5bf63/in-memory-kv-store-with-snapshot-versions) | Coding | ★★★☆☆ | 2026-03 |
 | [Roofline Analysis and Mixed-Precision Gradients for Matmul](https://crackmlinterview.com/problems/c79ddba7-e4c5-4629-b937-bd22d2e2889f/roofline-analysis-and-mixed-precision-gradients-for-matmul) | Machine Learning | ★★★☆☆ | 2026-03 |
 | [Resumable Weighted Batch Data Loader](https://crackmlinterview.com/problems/a61ded87-22e3-4a29-8e87-aed01193f208/resumable-weighted-batch-data-loader) | Coding | ★★★☆☆ | 2026-03 |
 | [Streaming Stop-Token Detection Across Chunk Boundaries](https://crackmlinterview.com/problems/da608202-e08f-4c14-8624-7a7b415288df/streaming-stop-token-detection-across-chunk-boundaries) | Coding | ★★★☆☆ | 2026-03 |

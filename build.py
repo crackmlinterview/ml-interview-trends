@@ -54,7 +54,7 @@ def fetch_questions():
     rows, page = [], 1000
     while True:
         req = urllib.request.Request(
-            f"{url}/rest/v1/questions?select=id,title,companies,category,difficulty,created_at,last_reported_at"
+            f"{url}/rest/v1/questions?select=id,title,companies,category,difficulty,created_at,last_reported_at,tags"
             f"&status=eq.approved&order=created_at.desc,id.asc&offset={len(rows)}&limit={page}",
             headers={"apikey": key, "Authorization": f"Bearer {key}", "Accept-Profile": "public"})
         with urllib.request.urlopen(req, timeout=60) as r:
@@ -157,6 +157,8 @@ def build(rows, today: date):
         "from real interview reports. The reports come from two places: questions people upload after their own "
         f"interviews, and interview posts on 1Point3Acres and other forums. Each one is rebuilt into a full problem on [Crack ML Interview]({SITE}).",
         "",
+        f"**Practise the real questions, with full problem statements and solutions: [crackmlinterview.com]({SITE}/problems)**",
+        "",
         f"_Updated {today.isoformat()} (weekly, Monday to Sunday, Pacific time). {len(rows):,} questions in the bank._",
         "",
         "## Questions added per week",
@@ -177,8 +179,17 @@ def build(rows, today: date):
     for s, n in sorted(co30.items(), key=lambda x: (-x[1], names[x[0]].lower()))[:15]:
         link = f"[{names[s]}](companies/{s}.md)" if s in big else names[s]
         L.append(f"| {link} | {n} |")
-    L += ["", "## Forward Deployed Engineer (FDE) interviews", "",
-          "What each FDE round tests, with common questions answered: [fde/](fde/README.md).", "",
+    L += ["", "## Read and practise", "",
+          "| Start here | What is in it |", "|---|---|",
+          "| [LLM interview guides](guides/llm/README.md) | Transformers, RAG, agents, fine-tuning, evaluation, serving, prompting, safety |",
+          "| [Classic ML guides](guides/classic-ml/README.md) | Bias and variance, metrics, trees and boosting, regression, clustering, neural nets, recommenders, ML system design |",
+          "| [AI-assisted programming](guides/ai-assisted-programming/README.md) | How coding interviews with an AI assistant work, and how to work well with one |",
+          "| [Startup interviews](guides/startups/README.md) | How loops differ at AI startups, take-homes, FDE roles, weighing an offer |",
+          "| [Forward Deployed Engineer rounds](fde/README.md) | What each FDE round tests, with common questions |",
+          "| [Coding patterns from real reports](topics/README.md) | Questions grouped by pattern: arrays, graphs, dynamic programming and more |",
+          "| [System design questions](system-design.md) | Reported ML and backend design questions |",
+          "| [Weekly trends](trends.md) | What was added each week, by type and company |",
+          "", f"Every question linked here is a real reported interview question with a full problem statement and editorial on [Crack ML Interview]({SITE}/problems). Free to browse, with new questions every week.", "",
           "## Questions by company", "",
           f"Companies with at least {MIN_COMPANY} reported questions, most questions first:", ""]
     L.append(" · ".join(f"[{names[s]}](companies/{s}.md) ({len(big[s])})" for s in top_all))
@@ -189,6 +200,87 @@ def build(rows, today: date):
           "- This repo updates itself every week. Corrections and suggestions: open an issue.", ""]
     (ROOT / "README.md").write_text("\n".join(L))
     return len(big)
+
+
+PATTERNS = ["array", "string", "hashmap", "greedy", "sorting", "graph", "dfs", "bfs", "dynamic-programming",
+            "two-pointer", "heap", "tree", "sliding-window", "binary-search", "recursion", "prefix-sum", "intervals",
+            "stack", "linked-list", "backtracking", "union-find", "trie", "topological-sort", "matrix", "sql",
+            "probability", "concurrency", "streaming", "caching", "ranking", "distributed-systems", "oop-design"]
+
+
+def esc(t: str) -> str:
+    return t.replace("|", "\\|")
+
+
+def topic_pages(rows):
+    st = ROOT / ".research" / "site_topics.txt"
+    site_topics = set(st.read_text().split()) if st.exists() else set()
+    d = ROOT / "topics"
+    d.mkdir(exist_ok=True)
+    for old in d.glob("*.md"):
+        old.unlink()
+    idx = ["# Coding patterns from real interview reports", "",
+           "Reported questions grouped by the pattern they use, newest first. Each link opens the full problem on "
+           f"[Crack ML Interview]({SITE}/problems).", "", "| Pattern | Questions |", "|---|---:|"]
+    for tag in PATTERNS:
+        qs = [q for q in rows if tag in (q.get("tags") or []) and q["category"] == "Coding & Leetcode-style Questions"]
+        if len(qs) < 15:
+            continue
+        qs.sort(key=lambda q: (q.get("last_reported_at") or q["created_at"], q["id"]), reverse=True)
+        name = tag.replace("-", " ")
+        L = [f"# {name.capitalize()} interview questions", "",
+             f"{len(qs)} reported coding questions use the {name} pattern. The 60 most recently reported are listed.", ""]
+        if f"/topic/{tag}" in site_topics:
+            L += [f"All of them, with filters: [{name} on Crack ML Interview]({SITE}/topic/{tag})", ""]
+        L += ["| Question | Companies | Difficulty |", "|---|---|---|"]
+        for q in qs[:60]:
+            cos = ", ".join(n for n, _ in companies_of(q)[:3]) or "-"
+            L.append(f"| [{esc(q['title'])}]({q_url(q)}) | {cos} | {stars(q['difficulty'])} |")
+        L += ["", f"_Part of [ML Interview Trends](../README.md). Practise these with solutions on [Crack ML Interview]({SITE})._", ""]
+        (d / f"{tag}.md").write_text("\n".join(L))
+        idx.append(f"| [{name.capitalize()}]({tag}.md) | {len(qs)} |")
+    idx += ["", "_Part of [ML Interview Trends](../README.md)._", ""]
+    (d / "README.md").write_text("\n".join(idx))
+
+
+def system_design_page(rows):
+    qs = [q for q in rows if q["category"] == "System Design for ML"]
+    qs.sort(key=lambda q: (q.get("last_reported_at") or q["created_at"], q["id"]), reverse=True)
+    L = ["# ML and backend system design questions from real interviews", "",
+         f"{len(qs)} reported system design questions, newest first (the 120 most recent are listed). "
+         f"Open one for the full problem and a worked outline on [Crack ML Interview]({SITE}/problems).", "",
+         "| Question | Companies | Difficulty |", "|---|---|---|"]
+    for q in qs[:120]:
+        cos = ", ".join(n for n, _ in companies_of(q)[:3]) or "-"
+        L.append(f"| [{esc(q['title'])}]({q_url(q)}) | {cos} | {stars(q['difficulty'])} |")
+    L += ["", "How to answer these: [ML system design framework](guides/classic-ml/ml-system-design-framework.md).", "",
+          f"_Part of [ML Interview Trends](README.md). Updated weekly from [Crack ML Interview]({SITE})._", ""]
+    (ROOT / "system-design.md").write_text("\n".join(L))
+
+
+def trends_page(rows, today):
+    this_mon = monday(today)
+    hist = Counter(monday(pt_day(q["created_at"])) for q in rows)
+    weeks = [this_mon - timedelta(weeks=i) for i in range(25, -1, -1)]
+    mx = max([hist.get(w, 0) for w in weeks] + [1])
+    L = ["# Weekly trends in ML interview questions", "",
+         f"_Updated {today.isoformat()}. Counts are questions added to the bank, by Monday-to-Sunday Pacific week._", "",
+         "## Added per week (last 26 weeks)", "", "| Week of | Added | |", "|---|---:|---|"]
+    for w in reversed(weeks):
+        n = hist.get(w, 0)
+        L.append(f"| {w:%b %d, %Y} | {n} | `{bar(n, mx)}` |")
+    by_month = defaultdict(Counter)
+    for q in rows:
+        by_month[f"{pt_day(q['created_at']):%Y-%m}"][TYPE_OF.get(q["category"], "Other")] += 1
+    months = sorted(by_month)[-6:]
+    kinds = sorted({k for m in months for k in by_month[m]})
+    L += ["", "## What kind of questions, by month", "",
+          "| Month | " + " | ".join(kinds) + " |", "|---|" + "---:|" * len(kinds)]
+    for m in reversed(months):
+        L.append(f"| {m} | " + " | ".join(str(by_month[m].get(k, 0)) for k in kinds) + " |")
+    L += ["", f"The current month is partial. See what was added this week: [{SITE}/new]({SITE}/new).", "",
+          f"_Part of [ML Interview Trends](README.md). Source: [Crack ML Interview]({SITE})._", ""]
+    (ROOT / "trends.md").write_text("\n".join(L))
 
 
 def fde_pages():
@@ -232,4 +324,7 @@ if __name__ == "__main__":
     today = datetime.now(PT).date()
     n_co = build(rows, today)
     n_fde = fde_pages()
+    topic_pages(rows)
+    system_design_page(rows)
+    trends_page(rows, today)
     print(f"{len(rows)} questions, {n_co} company pages, {n_fde} FDE pages")

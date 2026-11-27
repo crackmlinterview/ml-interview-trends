@@ -46,4 +46,4 @@ Full list with filters: [Roblox on Crack ML Interview](https://crackmlinterview.
 | [Design a Multi-Resource Task Scheduler for Batch Jobs](https://crackmlinterview.com/problems/54324839-0668-4c68-b631-372619d4a6a4/design-a-multi-resource-task-scheduler-for-batch-jobs) | System Design | ★★★★☆ | 2025-12 |
 | [Remove Prefix Strings](https://crackmlinterview.com/problems/850fe1d9-305f-44a8-a707-b96aa931e22d/remove-prefix-strings) | Coding | ★★★☆☆ | 2025-12 |
 | [Minimum Height Difference Between Distant Peaks](https://crackmlinterview.com/problems/4da5c920-69dd-4036-908e-38e2276aa12d/minimum-height-difference-between-distant-peaks) | Coding | ★★★☆☆ | 2025-12 |
-| [Maximum Number of Balls in a Box](https://crackmlinterview.com/problems/05288a7f-eb11-4ec7-a6a6-ace61ee26494/maximum-number-of-balls-in-a-box) | Coding | ★☆☆☆☆ | 2025-12 |
+| [Fullest Box by Digit Sum](https://crackmlinterview.com/problems/05288a7f-eb11-4ec7-a6a6-ace61ee26494/fullest-box-by-digit-sum) | Coding | ★★☆☆☆ | 2025-12 |
