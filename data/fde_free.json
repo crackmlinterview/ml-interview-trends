@@ -1,0 +1,230 @@
+[
+  {
+    "slug": "decomposition",
+    "name": "Decomposition and customer problem framing round",
+    "blurb": "Turn a vague business ask into a scoped, buildable plan: the outcome, the data you really have, the first slice and how you will know it worked.",
+    "updated": "2026-11-11",
+    "tldr": "The decomposition round hands you a business problem with no spec (\"our ops team wants AI to cut late shipments\") and watches how you get from there to a plan a team could start on Monday. Strong answers pin the outcome to a decision someone makes, check what data actually exists before designing anything, pick a first slice small enough to ship in weeks, and say how success will be measured. Model choice is the last thing you talk about, not the first.",
+    "sections": [
+      {
+        "id": "what-it-tests",
+        "title": "What this round tests",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Forward deployed work starts where a product spec would normally be: a customer with a problem, a deadline and a messy set of systems. This round is a compressed version of the first week on a new account. The interviewer usually plays the customer or a sponsor inside the customer, answers questions when asked, and volunteers little."
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Framing: can you turn \"use AI to fix X\" into a measurable outcome tied to a decision a person makes every day?",
+              "Data realism: do you ask what data exists, who owns it, how fresh it is and whether you can get access, before you design on top of it?",
+              "Prioritisation: can you cut the problem into a first slice that delivers value in two to six weeks, and say what you are deliberately not doing yet?",
+              "Technical plausibility: is the plan buildable with ordinary components, and do you know where the hard parts are (integration, data quality, permissions), not just the model?",
+              "Communication: can you explain the plan to a non-engineer, state your assumptions out loud, and adjust when the \"customer\" pushes back?"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is the decomposition round the same as a product sense interview?",
+        "a": "They overlap, but the decomposition round expects you to go further into data, integration and sequencing. A product sense answer can stop at what to build and why; an FDE answer has to say how it gets built inside the customer's systems and how you will know it worked."
+      },
+      {
+        "q": "Should I bring up machine learning or LLMs at all?",
+        "a": "Yes, where they are the right tool, but late. First show the decision, the data and a simple baseline. Then explain what a model would add and how you would prove it beats the baseline."
+      },
+      {
+        "q": "How many clarifying questions should I ask?",
+        "a": "Enough to fill in the outcome, the workflow and the data, usually five to eight good ones. Each question should change something in your plan; say why you are asking it."
+      },
+      {
+        "q": "What if the interviewer refuses to answer a question?",
+        "a": "State an assumption, say how the plan would change if it were wrong, and move on. That is exactly what you would do with a busy customer."
+      }
+    ]
+  },
+  {
+    "slug": "coding",
+    "name": "Practical coding round",
+    "blurb": "Working code against messy input: data wrangling, calling a paginated, rate-limited API, and debugging code you did not write.",
+    "updated": "2026-11-11",
+    "tldr": "FDE coding rounds look less like puzzles and more like a day on site: read a sample of real-looking data, call an API that paginates and rate-limits, aggregate the result correctly, and fix someone else's bug. Interviewers want code that runs early, handles the boring edge cases (duplicates, time zones, money, retries) and is tested as you go. Clever algorithms matter less than correctness and a clean structure you can extend when the follow-up arrives.",
+    "sections": [
+      {
+        "id": "what-it-tests",
+        "title": "What this round tests",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "The two coding questions in our bank that were reported from FDE interviews are practical: call a REST API and use the result, and validate a form and append the rows to a table. The other reported questions on this page's list are similar work from engineering loops at FDE-hiring companies: query an endpoint and combine the results, parse logs or CSVs into a report, crawl linked resources, or find the bug in a small service. Two of them drop you into an existing multi-file codebase rather than a blank editor."
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Getting to running code fast, then improving it, rather than designing in your head for 20 minutes.",
+              "Reading a data or API contract carefully: field types, nullability, pagination, error codes, units and time zones.",
+              "Handling the edge cases real data has: duplicates, out-of-order records, malformed rows, partial failures, money and dates.",
+              "Structure: small functions for fetch, parse, transform and output, so a follow-up (\"now add caching\", \"now make it resumable\") is a small change.",
+              "Debugging code you did not write: reproduce, isolate, fix, and protect the fix with a test."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is FDE coding easier than a standard software engineering coding interview?",
+        "a": "It is different rather than easier. Algorithmic depth matters less, but the bar on correctness with messy data, API behaviour and code quality is high, and the problems are longer and more open-ended."
+      },
+      {
+        "q": "Which language should I use?",
+        "a": "Python is the most common choice because data handling and HTTP are short to write. Use the language you are fastest and most correct in, unless the company asks for a specific one."
+      },
+      {
+        "q": "Can I look things up during the interview?",
+        "a": "It varies by company and round, and is not something our reports pin down. Ask at the start what is allowed. Even when documentation or an assistant is allowed, explain what you are checking and why."
+      },
+      {
+        "q": "Do I need to memorise LeetCode patterns?",
+        "a": "Know the basics well (hash maps, sorting, heaps, BFS and DFS, intervals, sliding windows), because they show up inside practical problems. Grinding hundreds of puzzles is a poor use of time for this role."
+      }
+    ]
+  },
+  {
+    "slug": "system-design",
+    "name": "System design for customer deployments",
+    "blurb": "Design inside someone else's environment: their identity, network and systems of record. RAG and agents, data pipelines and integrations that survive real failures.",
+    "updated": "2026-11-11",
+    "tldr": "FDE system design is not \"design Twitter\". The system runs inside a customer's world: their single sign-on, their network rules, their data residency, their system of record that you cannot change. Strong answers start from those constraints, define the contracts with existing systems, draw the data flow with idempotent writes, put permissions and audit at the centre, plan for partial failure and backfills, and end with a rollout the customer can operate. Size things with real arithmetic, not \"it scales\".",
+    "sections": [
+      {
+        "id": "what-it-tests",
+        "title": "What this round tests",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              "Designing under constraints you do not control: where the system may run (customer cloud account, on premises, your SaaS), which identity provider is used, what data may leave which region.",
+              "Integrating with systems of record through their real interfaces: rate-limited APIs, nightly files, change feeds, webhooks that arrive twice or out of order.",
+              "Security as a design input: authentication through the customer's single sign-on, authorisation that mirrors the source system's permissions, secrets, audit logs and personal data handling.",
+              "Failure and recovery: retries, dead-letter queues, replays, backfills and reprocessing after a bug, without double effects.",
+              "Operating it: rollout in stages, observability, cost, and what the customer's own team will run after you leave.",
+              "For AI systems: retrieval and agent design with evaluation, grounding and guardrails, not only a model call."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How is FDE system design different from a standard system design interview?",
+        "a": "Standard rounds usually let you assume a greenfield system you own. FDE rounds put the system inside a customer's environment, so identity, permissions, integration with systems you cannot change, data residency and rollout carry much more weight than raw scale."
+      },
+      {
+        "q": "Do I need to know RAG and agents for this round?",
+        "a": "For AI-focused companies, usually yes: many reported design questions are assistants or pipelines around a model. Know retrieval, chunking, hybrid search, reranking, evaluation and permission-aware filtering well enough to make and defend choices."
+      },
+      {
+        "q": "Should I name specific products?",
+        "a": "Name a category and the property you need (\"a vector index that supports filtering during search\"), and mention a product only as an example. Interviewers care about the property, and the customer may already have a standard."
+      },
+      {
+        "q": "How much time should go to security?",
+        "a": "Enough to make it part of the design rather than an afterthought: often a quarter of the discussion for enterprise deployments. Show where authentication happens, how authorisation is derived and what is logged."
+      }
+    ]
+  },
+  {
+    "slug": "ai-applications",
+    "name": "AI and LLM application round",
+    "blurb": "Build something useful on a model API: structured outputs, retrieval, tools and agents, with an evaluation that proves it works and guardrails for when it does not.",
+    "updated": "2026-11-11",
+    "tldr": "At AI companies the FDE loop often includes a round where you build or design a feature on top of a language model: extract fields from documents, answer questions over a corpus, or run an agent with tools. What separates strong candidates is not prompt tricks but engineering around the model: a precise output contract, a small labelled evaluation set built early, one change at a time measured against it, validation that catches bad outputs before they cause harm, and a clear rule for when a human takes over.",
+    "sections": [
+      {
+        "id": "what-it-tests",
+        "title": "What this round tests",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              "Turning a fuzzy task (\"read these invoices\") into an output contract a program can check: fields, types, allowed values, what to do when information is missing.",
+              "Evaluation: building a labelled set early, choosing metrics that match the business risk, and knowing the limits of using a model as a judge.",
+              "Iteration discipline: changing one thing at a time (instructions, examples, retrieval, decomposition into steps) and measuring each change.",
+              "Guardrails: schema validation, consistency checks, untrusted input that tries to give the model instructions, and safe fallbacks.",
+              "Production concerns: latency, cost per request, caching, rate limits, monitoring and feedback loops."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do I need machine learning theory for the AI application round?",
+        "a": "Less than for an ML engineer loop. You need to understand how models fail, how retrieval and evaluation work, and how to reason about cost and latency. Training theory rarely comes up unless the role is research-adjacent."
+      },
+      {
+        "q": "Which model or framework should I use in a live exercise?",
+        "a": "Whatever the interviewer provides, or a plain API call you can explain. Frameworks can hide what is happening; interviewers usually prefer seeing the loop, the validation and the evaluation in your own code."
+      },
+      {
+        "q": "How big should an evaluation set be?",
+        "a": "Big enough that the difference you care about is larger than the noise between runs: 50 to 200 cases is a common start, weighted towards the cases that matter most to the customer."
+      },
+      {
+        "q": "Is prompt engineering still worth practising?",
+        "a": "Clear instructions, examples and structured outputs matter, but they are a small part of the round. Practise them inside an evaluation loop rather than on their own."
+      }
+    ]
+  },
+  {
+    "slug": "behavioral",
+    "name": "Behavioral and customer scenario round",
+    "blurb": "Stories about ownership and judgement, plus live role-plays: a failed demo, an unhappy sponsor, a request you have to turn down.",
+    "updated": "2026-11-11",
+    "tldr": "FDE behavioral rounds mix the usual \"tell me about a time\" questions with customer role-plays, because the job puts you in front of customers who are frustrated, sceptical or asking for the wrong thing. Interviewers look for ownership (you fixed it, you did not wait), judgement under pressure, honest communication with people who are not engineers, and a real reason to want this job rather than a product engineering role. Prepare six to eight specific stories with numbers, and practise role-plays out loud.",
+    "sections": [
+      {
+        "id": "what-it-tests",
+        "title": "What this round tests",
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              "Ownership: you take a problem to the end, including the unglamorous parts (data access, a broken deployment at the customer, a missed deadline).",
+              "Customer judgement: you understand what the customer needs, which is not always what they ask for, and you can disagree without damaging trust.",
+              "Composure: when something fails in front of a customer, you stay calm, are honest about what happened and give a concrete next step.",
+              "Communication across levels: you can explain a technical trade-off to an executive in two sentences and to an engineer in detail.",
+              "Motivation: why forward deployed work specifically, with its travel, ambiguity and context switching, and why this company."
+            ]
+          },
+          {
+            "kind": "p",
+            "text": "None of the behavioral questions in our bank was reported from an FDE loop as such. Behavioral questions reported at companies that hire FDEs include project deep dives, company-values rounds, \"why this company\" with a decision framework, and an explicit behavioral and customer-engagement round at Scale AI. The question list below links to them."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are FDE behavioral rounds different from normal behavioral interviews?",
+        "a": "They cover the same ground but weight customer situations heavily, and often include live role-plays where you speak to an interviewer playing a customer or sponsor."
+      },
+      {
+        "q": "I have never had a customer-facing job. What stories can I use?",
+        "a": "Internal customers count: another team that depended on your service, users of a tool you built, or a stakeholder whose request you had to shape. Say who the customer was and what they needed."
+      },
+      {
+        "q": "How long should a behavioral answer be?",
+        "a": "About two minutes for the first telling, leaving time for follow-ups. Interviewers dig in with questions; let them."
+      },
+      {
+        "q": "Will they ask about travel?",
+        "a": "Many FDE roles involve time on customer sites. Expect a direct question about travel and be honest about what you can do."
+      }
+    ]
+  }
+]
