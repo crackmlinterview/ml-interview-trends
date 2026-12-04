@@ -6,7 +6,7 @@ Full list with filters: [Google DeepMind on Crack ML Interview](https://crackmli
 
 | Question | Type | Difficulty | Last reported |
 |---|---|---|---|
-| [LLM conceptual questions](https://crackmlinterview.com/problems/4db8ca5d-8e8a-4748-8a16-1b96d560a19b/llm-conceptual-questions) | Machine Learning | ★★★☆☆ | 2026-06 |
+| [Transformer Fundamentals: Attention, Positions and Normalization](https://crackmlinterview.com/problems/4db8ca5d-8e8a-4748-8a16-1b96d560a19b/transformer-fundamentals-attention-positions-and-normalizati) | Machine Learning | ★★★☆☆ | 2026-06 |
 | [Build an Undirected Graph and Traverse with DFS](https://crackmlinterview.com/problems/5fb31862-ffc1-47ba-922b-bd74c4cfd437/build-an-undirected-graph-and-traverse-with-dfs) | Coding | ★★☆☆☆ | 2026-06 |
 | [CAP Theorem in Distributed Systems](https://crackmlinterview.com/problems/f13b14b9-e2de-41dc-85a1-c476d6c5ae16/cap-theorem-in-distributed-systems) | System Design | ★★★☆☆ | 2025-12 |
 | [Fundamentals Toolkit for ML: Functional Programming, NP-Completeness, Calculus, Entropy, MGFs, Insertion Sort, CLT](https://crackmlinterview.com/problems/ed1a701a-4d1b-4c07-8701-a6bea8686c04/fundamentals-toolkit-for-ml-functional-programming-np-comple) | Machine Learning | ★★★☆☆ | 2025-12 |

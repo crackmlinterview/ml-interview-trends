@@ -275,6 +275,8 @@ def trends_page(rows, today):
     months = sorted(by_month)[-6:]
     kinds = sorted({k for m in months for k in by_month[m]})
     L += ["", "## What kind of questions, by month", "",
+          "Counts are by the month a question was added to the bank, not the month it was asked. "
+          "Large imports, such as the summer 2026 backfill, make some months look bigger than they were.", "",
           "| Month | " + " | ".join(kinds) + " |", "|---|" + "---:|" * len(kinds)]
     for m in reversed(months):
         L.append(f"| {m} | " + " | ".join(str(by_month[m].get(k, 0)) for k in kinds) + " |")

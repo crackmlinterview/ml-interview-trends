@@ -6,7 +6,7 @@ Full list with filters: [Reddit on Crack ML Interview](https://crackmlinterview.
 
 | Question | Type | Difficulty | Last reported |
 |---|---|---|---|
-| [Tennis Match Scoring](https://crackmlinterview.com/problems/526cfba7-7630-4bf7-b61e-f97828c1b355/tennis-match-scoring) | Coding | ★★★☆☆ | 2026-10 |
+| [Tennis Match Scoring](https://crackmlinterview.com/problems/526cfba7-7630-4bf7-b61e-f97828c1b355/tennis-match-scoring) | Coding | ★★★☆☆ | 2026-12 |
 | [Moderator List Hierarchy](https://crackmlinterview.com/problems/29f215ac-f3c9-40a7-b4fb-58e4e2cbce62/moderator-list-hierarchy) | Coding | ★★★☆☆ | 2026-06 |
 | [Comment-Prediction ML System](https://crackmlinterview.com/problems/41118041-207e-43ea-a075-c79fb7082f0a/comment-prediction-ml-system) | System Design | ★★★☆☆ | 2026-06 |
 | [MLE Live Coding EDA and Post-Category CTR](https://crackmlinterview.com/problems/7c521141-9a60-49f6-8217-03b1663277f8/mle-live-coding-eda-and-post-category-ctr) | Machine Learning | ★★★☆☆ | 2026-05 |

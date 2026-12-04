@@ -6,7 +6,7 @@ Full list with filters: [Rippling on Crack ML Interview](https://crackmlintervie
 
 | Question | Type | Difficulty | Last reported |
 |---|---|---|---|
-| [Expense Rules Engine (Extensible)](https://crackmlinterview.com/problems/be4ae463-ce04-4dc0-a314-8f9af023022c/expense-rules-engine-extensible) | Coding | ★★★★☆ | 2026-10 |
+| [Configurable Expense Policy Rules Engine](https://crackmlinterview.com/problems/be4ae463-ce04-4dc0-a314-8f9af023022c/configurable-expense-policy-rules-engine) | Coding | ★★★☆☆ | 2026-10 |
 | [Delivery Billing System: Cost, Pay-Up-To, 24h Active Drivers](https://crackmlinterview.com/problems/08fdfba1-ca44-41b0-baf2-4fb0c87ffefd/delivery-billing-system-cost-pay-up-to-24h-active-drivers) | Coding | ★★★☆☆ | 2026-10 |
 | [Maximum Time Required to Transfer Data](https://crackmlinterview.com/problems/e4fd6818-9539-4d46-9870-ba308a553bfa/maximum-time-required-to-transfer-data) | Coding | ★★★☆☆ | 2026-09 |
 | [Maximum Reporting Layer (Tree Height)](https://crackmlinterview.com/problems/439744ca-f7ba-4858-816e-e3bba525e622/maximum-reporting-layer-tree-height) | Coding | ★★☆☆☆ | 2026-09 |

@@ -1,12 +1,13 @@
 # Weekly trends in ML interview questions
 
-_Updated 2026-11-26. Counts are questions added to the bank, by Monday-to-Sunday Pacific week._
+_Updated 2026-12-03. Counts are questions added to the bank, by Monday-to-Sunday Pacific week._
 
 ## Added per week (last 26 weeks)
 
 | Week of | Added | |
 |---|---:|---|
-| Nov 23, 2026 | 13 | `█` |
+| Nov 30, 2026 | 5 | `█` |
+| Nov 23, 2026 | 17 | `█` |
 | Nov 16, 2026 | 6 | `█` |
 | Nov 09, 2026 | 26 | `█` |
 | Nov 02, 2026 | 23 | `█` |
@@ -31,18 +32,19 @@ _Updated 2026-11-26. Counts are questions added to the bank, by Monday-to-Sunday
 | Jun 22, 2026 | 8 | `█` |
 | Jun 15, 2026 | 9 | `█` |
 | Jun 08, 2026 | 3 | `█` |
-| Jun 01, 2026 | 2 | `█` |
 
 ## What kind of questions, by month
 
+Counts are by the month a question was added to the bank, not the month it was asked. Large imports, such as the summer 2026 backfill, make some months look bigger than they were.
+
 | Month | Behavioral | Coding | Machine Learning | Mobile Engineering | Other | System Design |
 |---|---:|---:|---:|---:|---:|---:|
-| 2026-11 | 0 | 50 | 0 | 0 | 0 | 18 |
+| 2026-12 | 0 | 3 | 0 | 0 | 0 | 0 |
+| 2026-11 | 0 | 56 | 0 | 0 | 0 | 18 |
 | 2026-10 | 22 | 107 | 4 | 0 | 0 | 36 |
 | 2026-09 | 1 | 228 | 3 | 0 | 0 | 1 |
 | 2026-08 | 0 | 1156 | 61 | 0 | 0 | 21 |
 | 2026-07 | 49 | 1499 | 110 | 19 | 1 | 244 |
-| 2026-06 | 0 | 13 | 8 | 0 | 0 | 9 |
 
 The current month is partial. See what was added this week: [https://crackmlinterview.com/new](https://crackmlinterview.com/new).
 

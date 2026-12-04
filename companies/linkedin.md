@@ -16,7 +16,7 @@ Full list with filters: [LinkedIn on Crack ML Interview](https://crackmlintervie
 | [Phone Keypad Word Filter](https://crackmlinterview.com/problems/084b8b95-6c55-4867-ba98-84d77a599820/phone-keypad-word-filter) | Coding | ★★★☆☆ | 2026-10 |
 | [A Lasting Change You Made to How Your Organization Works](https://crackmlinterview.com/problems/9b2cf821-6ba6-413d-9dcd-aaaa39f8e463/a-lasting-change-you-made-to-how-your-organization-works) | Behavioral | ★★★☆☆ | 2026-07 |
 | [2-D Matrix Range Sum with Point Updates](https://crackmlinterview.com/problems/658c0d7c-81c3-4a49-8e4b-bcfb605c96af/2-d-matrix-range-sum-with-point-updates) | Coding | ★★★★☆ | 2026-07 |
-| [Project Deep-Dive on Four-Axis Rubric](https://crackmlinterview.com/problems/e34e6e01-60f2-4cc0-b8f1-3f10c83a4163/project-deep-dive-on-four-axis-rubric) | Behavioral | ★★★☆☆ | 2026-04 |
+| [Deep Dive on a Recent Project You Led](https://crackmlinterview.com/problems/e34e6e01-60f2-4cc0-b8f1-3f10c83a4163/deep-dive-on-a-recent-project-you-led) | Behavioral | ★★★☆☆ | 2026-04 |
 | [Frequency-Based Eviction Cache](https://crackmlinterview.com/problems/9242ef8d-3388-49c1-9c0f-c251240503da/frequency-based-eviction-cache) | Coding | ★★★★☆ | 2026-04 |
 | [Distributed Job Scheduler / Calendar Service](https://crackmlinterview.com/problems/7f20a7eb-0899-47a9-a2b4-8c4418ea583b/distributed-job-scheduler-calendar-service) | System Design | ★★★★☆ | 2026-04 |
 | [Type-Ahead / Autocomplete Suggestions](https://crackmlinterview.com/problems/67b2a646-c50e-4e15-bd26-d46f3dc46d96/type-ahead-autocomplete-suggestions) | System Design | ★★★☆☆ | 2026-04 |
@@ -36,7 +36,7 @@ Full list with filters: [LinkedIn on Crack ML Interview](https://crackmlintervie
 | [Single-Machine Key-Value Store with Filesystem Spill](https://crackmlinterview.com/problems/7e5739f2-4462-4839-afce-bfe921e17948/single-machine-key-value-store-with-filesystem-spill) | System Design | ★★★★☆ | 2025-12 |
 | [Service Dependency Impact Propagation](https://crackmlinterview.com/problems/e3e99788-b023-429b-b7c7-e6e860fd0889/service-dependency-impact-propagation) | Coding | ★★★☆☆ | 2025-12 |
 | [Function Inclusive and Exclusive Time](https://crackmlinterview.com/problems/1697b5f5-388a-4981-b0d0-e31473a9247b/function-inclusive-and-exclusive-time) | Coding | ★★★☆☆ | 2025-11 |
-| [Sparse Vector and Matrix Product](https://crackmlinterview.com/problems/5d1633d8-7061-4fa2-bba7-d8b1e2e6d3cc/sparse-vector-and-matrix-product) | Coding | ★★★★☆ | 2025-11 |
+| [Sparse Vector and Matrix Product](https://crackmlinterview.com/problems/5d1633d8-7061-4fa2-bba7-d8b1e2e6d3cc/sparse-vector-and-matrix-product) | Coding | ★★★☆☆ | 2025-11 |
 | [Count Subarrays Where First = Last = Max](https://crackmlinterview.com/problems/520c5851-da9c-4ed1-9b76-2b590483b929/count-subarrays-where-first-last-max) | Coding | ★★★☆☆ | 2025-11 |
 | [Real-Time Collaborative Code Editor](https://crackmlinterview.com/problems/3a52934b-18e4-40c2-8b01-19f1d8b3cad4/real-time-collaborative-code-editor) | System Design | ★★★☆☆ | 2025-11 |
 | [Ranked-Choice Voting (Instant Runoff)](https://crackmlinterview.com/problems/b78b3a48-55f8-48db-bc53-7223910483b1/ranked-choice-voting-instant-runoff) | Coding | ★★★☆☆ | 2025-11 |

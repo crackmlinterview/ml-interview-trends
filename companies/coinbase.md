@@ -9,7 +9,7 @@ Full list with filters: [Coinbase on Crack ML Interview](https://crackmlintervie
 | [Design a Crypto Brokerage Order System](https://crackmlinterview.com/problems/ee908a95-8fba-468f-a802-44145aa61ca7/design-a-crypto-brokerage-order-system) | System Design | ★★★★☆ | 2026-07 |
 | [Design a Credit-Approval Risk Engine](https://crackmlinterview.com/problems/500c74c6-f119-48b4-9556-2d59aedb08ab/design-a-credit-approval-risk-engine) | System Design | ★★★★☆ | 2026-07 |
 | [Design a Multi-Chain Crypto Ledger & Wallet History](https://crackmlinterview.com/problems/4ceee080-0582-45a2-a900-2eb5872da570/design-a-multi-chain-crypto-ledger-wallet-history) | System Design | ★★★★☆ | 2026-07 |
-| [Design Coinbase Explore Real-Time Price Dashboard](https://crackmlinterview.com/problems/29267f96-7adb-4c45-ad81-14cd3ed084a3/design-coinbase-explore-real-time-price-dashboard) | System Design | ★★★★☆ | 2026-07 |
+| [Real-Time Crypto Price Dashboard](https://crackmlinterview.com/problems/29267f96-7adb-4c45-ad81-14cd3ed084a3/real-time-crypto-price-dashboard) | System Design | ★★★★☆ | 2026-07 |
 | [Ring Buffer (Producer - Consumer with Backpressure)](https://crackmlinterview.com/problems/9686a4d6-e32d-47b3-8ba1-87eb37e0828d/ring-buffer-producer-consumer-with-backpressure) | Coding | ★★★★☆ | 2026-06 |
 | [Flappy Bird Controller: Decide When to Jump](https://crackmlinterview.com/problems/4c7a833f-8c74-4cf1-b1d6-b9d8a26ce672/flappy-bird-controller-decide-when-to-jump) | Coding | ★★★☆☆ | 2026-05 |
 | [Frontend System Design - Crypto Trading UI Architecture](https://crackmlinterview.com/problems/da156112-d312-486d-ac95-493ecd529519/frontend-system-design-crypto-trading-ui-architecture) | Coding | ★★★☆☆ | 2026-05 |

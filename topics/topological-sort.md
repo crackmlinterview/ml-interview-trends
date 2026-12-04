@@ -6,6 +6,7 @@ All of them, with filters: [topological sort on Crack ML Interview](https://crac
 
 | Question | Companies | Difficulty |
 |---|---|---|
+| [Spreadsheet / Formula Engine](https://crackmlinterview.com/problems/7d218098-caef-4008-97a6-77f1f0d6787c/spreadsheet-formula-engine) | Harvey | ★★★☆☆ |
 | [Merge Two Sequences Preserving Each Order](https://crackmlinterview.com/problems/4ce047fd-916c-442e-98db-1802cbf08d78/merge-two-sequences-preserving-each-order) | Google | ★★★☆☆ |
 | [Workflow Service: Create and Execute Dependent Steps](https://crackmlinterview.com/problems/5a336c65-f473-4ae2-afc8-9bce6f2086f7/workflow-service-create-and-execute-dependent-steps) | FurtherAI | ★★★☆☆ |
 | [Work Queue with Task Dependencies (Leases, Retries, Dead-Letter)](https://crackmlinterview.com/problems/837fdee2-d7af-4bfd-80b4-441c59252ead/work-queue-with-task-dependencies-leases-retries-dead-letter) | OpenAI | ★★★★☆ |
@@ -20,7 +21,6 @@ All of them, with filters: [topological sort on Crack ML Interview](https://crac
 | [Task Scheduler with Priority](https://crackmlinterview.com/problems/df154325-b22d-404b-8f4e-048b6f2f8570/task-scheduler-with-priority) | IXL | ★★★☆☆ |
 | [Graph API: Insert/Configure/Validate with Cycle Detection and Structural Constraints](https://crackmlinterview.com/problems/2185626b-c3d4-41c7-9b3a-c150fcb37717/graph-api-insertconfigurevalidate-with-cycle-detection-and-s) | NVIDIA | ★★★★☆ |
 | [Activate Features with Prerequisites](https://crackmlinterview.com/problems/4add4b51-a74f-4bc0-b426-1ea65777f6b1/activate-features-with-prerequisites) | Google | ★★★☆☆ |
-| [Spreadsheet / Formula Engine](https://crackmlinterview.com/problems/7d218098-caef-4008-97a6-77f1f0d6787c/spreadsheet-formula-engine) | Harvey | ★★★☆☆ |
 | [Services Affected by a Shutdown](https://crackmlinterview.com/problems/030663c2-00e9-4b73-9cef-938a6d288125/services-affected-by-a-shutdown) | Amazon | ★★☆☆☆ |
 | [Topological Sort with Declaration-Order Tie-Breaking](https://crackmlinterview.com/problems/e3d2c6ad-6cc0-41ee-9fe9-ec8bedb63012/topological-sort-with-declaration-order-tie-breaking) | Roblox | ★★★☆☆ |
 | [Can All Courses Be Completed?](https://crackmlinterview.com/problems/3a2d9ef6-937f-4796-bd57-9dc09ad303f3/can-all-courses-be-completed) | JPMorgan | ★★★☆☆ |

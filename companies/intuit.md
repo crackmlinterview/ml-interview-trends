@@ -1,11 +1,12 @@
 # Intuit interview questions
 
-13 questions reported from Intuit interviews, newest report first. Mix: Coding 12, System Design 1.
+14 questions reported from Intuit interviews, newest report first. Mix: Coding 13, System Design 1.
 
 Full list with filters: [Intuit on Crack ML Interview](https://crackmlinterview.com/company/intuit)
 
 | Question | Type | Difficulty | Last reported |
 |---|---|---|---|
+| [Flight Seat Booking Manager](https://crackmlinterview.com/problems/fb462020-dd99-4e24-9da7-b99483794ff5/flight-seat-booking-manager) | Coding | ★★☆☆☆ | 2026-12 |
 | [Add One to a Digit Array](https://crackmlinterview.com/problems/b18eb7e6-1b17-44a6-99d8-768394b019bd/add-one-to-a-digit-array) | Coding | ★★☆☆☆ | 2026-06 |
 | [Premium Product Recommendation System](https://crackmlinterview.com/problems/1c527057-a9cc-495e-83bf-f45ff8a12064/premium-product-recommendation-system) | System Design | ★★★☆☆ | 2026-06 |
 | [Small Business Network: Degrees of Separation](https://crackmlinterview.com/problems/23e55d38-2240-44b3-ae8b-1f020eb63d61/small-business-network-degrees-of-separation) | Coding | ★★★☆☆ | 2026-05 |

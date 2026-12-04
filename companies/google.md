@@ -1,11 +1,12 @@
 # Google interview questions
 
-125 questions reported from Google interviews, newest report first. Mix: Coding 115, Behavioral 5, Machine Learning 3, System Design 2.
+126 questions reported from Google interviews, newest report first. Mix: Coding 116, Behavioral 5, Machine Learning 3, System Design 2.
 
 Full list with filters: [Google on Crack ML Interview](https://crackmlinterview.com/company/google)
 
 | Question | Type | Difficulty | Last reported |
 |---|---|---|---|
+| [Pick a Binary-Tree Root with Color-Cycling Levels](https://crackmlinterview.com/problems/0b6d557b-96d8-4a6a-a4ff-f4b1af373b0c/pick-a-binary-tree-root-with-color-cycling-levels) | Coding | ★★★☆☆ | 2026-11 |
 | [Maximum Subarray Endpoint Score](https://crackmlinterview.com/problems/08c78040-f97e-4a87-85e1-be4635a6b801/maximum-subarray-endpoint-score) | Coding | ★★★☆☆ | 2026-11 |
 | [Merge Two Sequences Preserving Each Order](https://crackmlinterview.com/problems/4ce047fd-916c-442e-98db-1802cbf08d78/merge-two-sequences-preserving-each-order) | Coding | ★★★☆☆ | 2026-11 |
 | [Merge Overlapping Shifts into an On-Duty Schedule](https://crackmlinterview.com/problems/e9954bd1-2084-46bf-9f3b-ef34e53e4149/merge-overlapping-shifts-into-an-on-duty-schedule) | Coding | ★★★☆☆ | 2026-11 |
@@ -91,7 +92,7 @@ Full list with filters: [Google on Crack ML Interview](https://crackmlinterview.
 | [Design a Multi-Tenant, Multi-Region API Rate Limiter](https://crackmlinterview.com/problems/ee597463-87d4-4f8f-9703-db29fe68da19/design-a-multi-tenant-multi-region-api-rate-limiter) | System Design | ★★★★☆ | 2026-07 |
 | [Dictionary Words by Prefix](https://crackmlinterview.com/problems/afad0100-e0b8-447f-8e63-5ec015b0557d/dictionary-words-by-prefix) | Coding | ★★★☆☆ | 2026-07 |
 | [Longest Step-by-One Chain in a Tree](https://crackmlinterview.com/problems/a65bfa97-05f0-4898-8b69-c2c58906dea3/longest-step-by-one-chain-in-a-tree) | Coding | ★★★☆☆ | 2026-07 |
-| [LLM conceptual questions](https://crackmlinterview.com/problems/4db8ca5d-8e8a-4748-8a16-1b96d560a19b/llm-conceptual-questions) | Machine Learning | ★★★☆☆ | 2026-06 |
+| [Transformer Fundamentals: Attention, Positions and Normalization](https://crackmlinterview.com/problems/4db8ca5d-8e8a-4748-8a16-1b96d560a19b/transformer-fundamentals-attention-positions-and-normalizati) | Machine Learning | ★★★☆☆ | 2026-06 |
 | [Website Activity Analytics: Unique Users + Session Time](https://crackmlinterview.com/problems/c8f8b372-e2ee-4036-b07f-5ca403f96c99/website-activity-analytics-unique-users-session-time) | Coding | ★★★☆☆ | 2026-06 |
 | [2D Points Connected Components by Radius](https://crackmlinterview.com/problems/a714fd00-4842-4387-95a1-4fad4bcfa16e/2d-points-connected-components-by-radius) | Coding | ★★★☆☆ | 2026-06 |
 | [Fewest Rooms for a Day of Meetings](https://crackmlinterview.com/problems/5e134a0f-296f-42ec-8e48-4f19621207e9/fewest-rooms-for-a-day-of-meetings) | Coding | ★★★☆☆ | 2026-06 |
@@ -110,9 +111,9 @@ Full list with filters: [Google on Crack ML Interview](https://crackmlinterview.
 | [Design a Real-Time Product Recommendation System](https://crackmlinterview.com/problems/4758a02b-8f43-4cd6-8e44-2fb1ebe818f9/design-a-real-time-product-recommendation-system) | System Design | ★★★★☆ | 2026-05 |
 | [Design a Tic-Tac-Toe System (k Players, n x n Board)](https://crackmlinterview.com/problems/1383beb3-cf7c-4775-88c4-f752689d8702/design-a-tic-tac-toe-system-k-players-n-x-n-board) | Coding | ★★★☆☆ | 2026-05 |
 | [Validate Feature Requests Against Dependencies](https://crackmlinterview.com/problems/a208cc5f-ed8c-4edc-a285-8cdac2d52d4a/validate-feature-requests-against-dependencies) | Coding | ★★★☆☆ | 2026-05 |
-| [Checksum-Based Chunk Validation](https://crackmlinterview.com/problems/98513885-b3c3-4814-ae99-2f0c54ba17b9/checksum-based-chunk-validation) | Coding | ★★★☆☆ | 2026-05 |
+| [Checksum-Based Chunk Validation](https://crackmlinterview.com/problems/98513885-b3c3-4814-ae99-2f0c54ba17b9/checksum-based-chunk-validation) | Coding | ★★☆☆☆ | 2026-05 |
 | [Largest Group of Two-Digit Numbers Sharing Digits](https://crackmlinterview.com/problems/f622e77a-bba5-49fa-8706-289f72f2c7a1/largest-group-of-two-digit-numbers-sharing-digits) | Coding | ★★★☆☆ | 2026-05 |
-| [Max Coins Collected by Jumping Over Tokens](https://crackmlinterview.com/problems/c865aed8-0266-48f9-8b7d-1d43e5d10fa1/max-coins-collected-by-jumping-over-tokens) | Coding | ★★★★☆ | 2026-05 |
+| [Maximum Coins Along a Path of Short Forward Jumps](https://crackmlinterview.com/problems/c865aed8-0266-48f9-8b7d-1d43e5d10fa1/maximum-coins-along-a-path-of-short-forward-jumps) | Coding | ★★★☆☆ | 2026-05 |
 | [Gate Entry / Exit Time Resolution with Tie-Break Rules](https://crackmlinterview.com/problems/22e3c9bd-498f-4a99-b592-97111b3aa870/gate-entry-exit-time-resolution-with-tie-break-rules) | Coding | ★★★★☆ | 2026-05 |
 | [Necklace Cut into Two Halves with Equal D/R Counts](https://crackmlinterview.com/problems/dd8ae8fa-684a-4d8c-88de-b509f801476d/necklace-cut-into-two-halves-with-equal-dr-counts) | Coding | ★★★☆☆ | 2026-05 |
 | [Friendship Connectivity Queries](https://crackmlinterview.com/problems/684e9627-1a38-4b57-94ee-fc706e51e05a/friendship-connectivity-queries) | Coding | ★★★☆☆ | 2026-05 |

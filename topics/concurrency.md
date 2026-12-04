@@ -6,9 +6,9 @@ All of them, with filters: [concurrency on Crack ML Interview](https://crackmlin
 
 | Question | Companies | Difficulty |
 |---|---|---|
+| [Weighted-Capacity Cache with a Time-to-Live Follow-up](https://crackmlinterview.com/problems/99ae285d-cf5c-4f36-91d9-acfb0656de1e/weighted-capacity-cache-with-a-time-to-live-follow-up) | Netflix | ★★★☆☆ |
 | [Per-Client Request Limiter with Bounded Memory](https://crackmlinterview.com/problems/167248b5-f5c9-43c6-a14e-b3dab5481098/per-client-request-limiter-with-bounded-memory) | StackAdapt | ★★★☆☆ |
 | [Blocking Sliding-Window Rate Limiter](https://crackmlinterview.com/problems/a1bde41d-01a1-4b2c-a6a0-93f8256dc2cd/blocking-sliding-window-rate-limiter) | DRW | ★★★☆☆ |
-| [Weighted-Capacity Cache with a Time-to-Live Follow-up](https://crackmlinterview.com/problems/99ae285d-cf5c-4f36-91d9-acfb0656de1e/weighted-capacity-cache-with-a-time-to-live-follow-up) | Netflix | ★★★☆☆ |
 | [Task Scheduler with One Queue per Name](https://crackmlinterview.com/problems/00b675ce-b471-4a5d-afac-7058ec4821d0/task-scheduler-with-one-queue-per-name) | Airwallex | ★★★☆☆ |
 | [High-Concurrency Prompt Template Deduplication (Array + Hash Map)](https://crackmlinterview.com/problems/6628e18f-c16e-46ab-a323-666239aad768/high-concurrency-prompt-template-deduplication-array-hash-ma) | Anthropic | ★★★★☆ |
 | [Sort and Run Tests](https://crackmlinterview.com/problems/4175be5b-1104-45ec-8b24-f6909f84aa87/sort-and-run-tests) | Amazon | ★★★☆☆ |

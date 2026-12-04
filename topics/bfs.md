@@ -1,11 +1,12 @@
 # Bfs interview questions
 
-157 reported coding questions use the bfs pattern. The 60 most recently reported are listed.
+158 reported coding questions use the bfs pattern. The 60 most recently reported are listed.
 
 All of them, with filters: [bfs on Crack ML Interview](https://crackmlinterview.com/topic/bfs)
 
 | Question | Companies | Difficulty |
 |---|---|---|
+| [Pick a Binary-Tree Root with Color-Cycling Levels](https://crackmlinterview.com/problems/0b6d557b-96d8-4a6a-a4ff-f4b1af373b0c/pick-a-binary-tree-root-with-color-cycling-levels) | Google | ★★★☆☆ |
 | [Shortest Distance Between Two Pins via Shared Boards](https://crackmlinterview.com/problems/a5294be6-0d9a-42d4-9868-35a263619a29/shortest-distance-between-two-pins-via-shared-boards) | Pinterest | ★★★☆☆ |
 | [Minutes Until Every Fresh Cell Spoils](https://crackmlinterview.com/problems/d10e6c52-de58-4c09-84bb-b03a34144a5d/minutes-until-every-fresh-cell-spoils) | Microsoft | ★★★☆☆ |
 | [Maximum Area of an Island in a Grid](https://crackmlinterview.com/problems/2f8d9993-ef7a-4199-be86-10f31bd80634/maximum-area-of-an-island-in-a-grid) | Flexport | ★★★☆☆ |
@@ -65,6 +66,5 @@ All of them, with filters: [bfs on Crack ML Interview](https://crackmlinterview.
 | [Find Unreachable Heap Objects with References](https://crackmlinterview.com/problems/f07e3e3c-e419-420f-b2b1-0de672f98a1d/find-unreachable-heap-objects-with-references) | Anduril | ★★★☆☆ |
 | [Shortest Path in a Grid (DFS/BFS) with DFS Backtracking + Memo/DP Follow-up](https://crackmlinterview.com/problems/67d29134-d3f3-477d-9982-b1dbefd5c477/shortest-path-in-a-grid-dfsbfs-with-dfs-backtracking-memodp-) | AppLovin | ★★★☆☆ |
 | [Count Invalid Nodes in a Binary Search Tree](https://crackmlinterview.com/problems/4ee0923e-2eb7-4627-82fa-b7d84755c4e2/count-invalid-nodes-in-a-binary-search-tree) | AppLovin | ★★★☆☆ |
-| [Determine Valid Build Order](https://crackmlinterview.com/problems/0eaa601c-24b6-47db-9198-6bcf633b64f3/determine-valid-build-order) | Airtable | ★★★☆☆ |
 
 _Part of [ML Interview Trends](../README.md). Practise these with solutions on [Crack ML Interview](https://crackmlinterview.com)._

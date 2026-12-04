@@ -1,11 +1,13 @@
 # Sorting interview questions
 
-291 reported coding questions use the sorting pattern. The 60 most recently reported are listed.
+293 reported coding questions use the sorting pattern. The 60 most recently reported are listed.
 
 All of them, with filters: [sorting on Crack ML Interview](https://crackmlinterview.com/topic/sorting)
 
 | Question | Companies | Difficulty |
 |---|---|---|
+| [Sort an Integer Array with Quicksort](https://crackmlinterview.com/problems/3ca7a04e-13c4-423c-8d2b-19839d7ba8af/sort-an-integer-array-with-quicksort) | ByteDance | ★★★☆☆ |
+| [Minimum and Maximum Disk Clustering Cost](https://crackmlinterview.com/problems/88503cdd-ebd4-408b-a821-96c6b0ea40cc/minimum-and-maximum-disk-clustering-cost) | Confluent | ★★★★☆ |
 | [Can All Tasks Meet Their Deadlines](https://crackmlinterview.com/problems/d0ad17a1-3413-4ade-a9f2-08ee9622dd77/can-all-tasks-meet-their-deadlines) | D. E. Shaw | ★★★☆☆ |
 | [Merge Time Intervals From Multiple Detectors](https://crackmlinterview.com/problems/a0c04f41-184d-4d9f-b813-9a46ca85e231/merge-time-intervals-from-multiple-detectors) | Amazon | ★★☆☆☆ |
 | [Prioritized Task Listing with Sub-task Ordering](https://crackmlinterview.com/problems/e32d82cc-0434-4055-a64d-2917fb4d8f36/prioritized-task-listing-with-sub-task-ordering) | Meta | ★★★☆☆ |
@@ -64,7 +66,5 @@ All of them, with filters: [sorting on Crack ML Interview](https://crackmlinterv
 | [Minimum Requests to Bring Servers Down](https://crackmlinterview.com/problems/e3afcd1e-a3cf-4ee0-a0ec-76b4a9da3c3a/minimum-requests-to-bring-servers-down) | Amazon | ★★★★☆ |
 | [Minimum Groups With Max Difference Constraint](https://crackmlinterview.com/problems/e29dc87e-64fa-47d9-8748-7417959a8360/minimum-groups-with-max-difference-constraint) | Amazon | ★★☆☆☆ |
 | [Minimum Sum of Paired Absolute Differences](https://crackmlinterview.com/problems/dfadf88d-326e-42a2-936f-075517da8346/minimum-sum-of-paired-absolute-differences) | Amazon | ★★☆☆☆ |
-| [Simplified Top-K Largest](https://crackmlinterview.com/problems/da27f56c-b743-40ee-b5f3-b2382d733f5c/simplified-top-k-largest) | Amazon | ★★☆☆☆ |
-| [Index Permutation Maximizing Weighted Sum](https://crackmlinterview.com/problems/d6591ea6-912c-435b-8def-ce315ac33060/index-permutation-maximizing-weighted-sum) | Amazon | ★★★☆☆ |
 
 _Part of [ML Interview Trends](../README.md). Practise these with solutions on [Crack ML Interview](https://crackmlinterview.com)._

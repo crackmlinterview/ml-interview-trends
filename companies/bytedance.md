@@ -1,11 +1,12 @@
 # ByteDance interview questions
 
-57 questions reported from ByteDance interviews, newest report first. Mix: Coding 47, System Design 7, Machine Learning 3.
+58 questions reported from ByteDance interviews, newest report first. Mix: Coding 48, System Design 7, Machine Learning 3.
 
 Full list with filters: [ByteDance on Crack ML Interview](https://crackmlinterview.com/company/bytedance)
 
 | Question | Type | Difficulty | Last reported |
 |---|---|---|---|
+| [Sort an Integer Array with Quicksort](https://crackmlinterview.com/problems/3ca7a04e-13c4-423c-8d2b-19839d7ba8af/sort-an-integer-array-with-quicksort) | Coding | ★★★☆☆ | 2026-11 |
 | [Meeting Rooms II (Minimum Rooms Required)](https://crackmlinterview.com/problems/67788b3a-7d50-4811-93df-aa16d6723dd3/meeting-rooms-ii-minimum-rooms-required) | Coding | ★★★☆☆ | 2026-10 |
 | [Attend All Meetings Without Conflicts](https://crackmlinterview.com/problems/02130092-c1ee-43df-8d7f-603a437effdb/attend-all-meetings-without-conflicts) | Coding | ★★☆☆☆ | 2026-10 |
 | [All Paths Lead to the Destination](https://crackmlinterview.com/problems/c7623fc2-8349-4e52-b1af-fc8094146db7/all-paths-lead-to-the-destination) | Coding | ★★★☆☆ | 2026-10 |

@@ -43,7 +43,7 @@ Full list with filters: [OpenAI on Crack ML Interview](https://crackmlinterview.
 | [GPU Credit Ledger with Expiring Grants](https://crackmlinterview.com/problems/40b8ad67-3cbb-4aac-ab2b-209a35744d12/gpu-credit-ledger-with-expiring-grants) | Coding | ★★★☆☆ | 2026-07 |
 | [Design a Distributed Training Platform for Foundation Models](https://crackmlinterview.com/problems/f3c179ea-0bf5-42bc-b1ed-c9f654208b61/design-a-distributed-training-platform-for-foundation-models) | System Design | ★★★★☆ | 2026-06 |
 | [Design a GPU Scheduling Platform](https://crackmlinterview.com/problems/489427d7-8f49-4a32-be16-61a427092236/design-a-gpu-scheduling-platform) | System Design | ★★★★☆ | 2026-06 |
-| [LLM conceptual questions](https://crackmlinterview.com/problems/4db8ca5d-8e8a-4748-8a16-1b96d560a19b/llm-conceptual-questions) | Machine Learning | ★★★☆☆ | 2026-06 |
+| [Transformer Fundamentals: Attention, Positions and Normalization](https://crackmlinterview.com/problems/4db8ca5d-8e8a-4748-8a16-1b96d560a19b/transformer-fundamentals-attention-positions-and-normalizati) | Machine Learning | ★★★☆☆ | 2026-06 |
 | [Grid Infection and Immunity Simulation](https://crackmlinterview.com/problems/3af121dc-a6a8-47e3-ab9c-c67e135795f9/grid-infection-and-immunity-simulation) | Coding | ★★★★☆ | 2026-06 |
 | [Two-Team Turn-Based Battle Simulator](https://crackmlinterview.com/problems/223b1d5c-139e-44e1-8605-6d716871f1c5/two-team-turn-based-battle-simulator) | Coding | ★★★☆☆ | 2026-06 |
 | [Social Network with Immutable Snapshots + Followers Index + Recommendations](https://crackmlinterview.com/problems/f8476085-f0d1-4275-81d5-e774c858c9dc/social-network-with-immutable-snapshots-followers-index-reco) | Coding | ★★★☆☆ | 2026-06 |

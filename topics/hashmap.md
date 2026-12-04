@@ -6,6 +6,7 @@ All of them, with filters: [hashmap on Crack ML Interview](https://crackmlinterv
 
 | Question | Companies | Difficulty |
 |---|---|---|
+| [Spreadsheet / Formula Engine](https://crackmlinterview.com/problems/7d218098-caef-4008-97a6-77f1f0d6787c/spreadsheet-formula-engine) | Harvey | ★★★☆☆ |
 | [Text Highlighting / Citation Tagging](https://crackmlinterview.com/problems/8c4d7b77-f519-433c-8007-f278a994281b/text-highlighting-citation-tagging) | Harvey | ★★★☆☆ |
 | [Sparse Matrix Class (Store / Print / Add / Multiply)](https://crackmlinterview.com/problems/b6219335-2cca-4ddf-bcaa-6c028d169ad9/sparse-matrix-class-store-print-add-multiply) | Pinterest | ★★★☆☆ |
 | [Policy Violation Records Aggregation](https://crackmlinterview.com/problems/2a900451-1303-4182-8ecb-aee47455a4df/policy-violation-records-aggregation) | Pinterest | ★★★☆☆ |
@@ -65,6 +66,5 @@ All of them, with filters: [hashmap on Crack ML Interview](https://crackmlinterv
 | [Count Groups](https://crackmlinterview.com/problems/901238ad-51a0-4976-9dda-f69dbb4099ac/count-groups) | Twilio | ★★★☆☆ |
 | [Two Sum: Find Indices of Two Numbers Summing to Target](https://crackmlinterview.com/problems/6be1738b-7c93-4297-87e8-ab816c9c40ef/two-sum-find-indices-of-two-numbers-summing-to-target) | Visa | ★★☆☆☆ |
 | [NFT Borrowing System with Search and Reporting Functions](https://crackmlinterview.com/problems/2d24ef6a-2a23-41cb-a0b2-bf463ada610e/nft-borrowing-system-with-search-and-reporting-functions) | Uniswap | ★★★☆☆ |
-| [Decrypt String (Two-Cipher Relay)](https://crackmlinterview.com/problems/1e35a2e5-cbe8-4c59-b22d-6d324eacaba1/decrypt-string-two-cipher-relay) | Upstart | ★★★☆☆ |
 
 _Part of [ML Interview Trends](../README.md). Practise these with solutions on [Crack ML Interview](https://crackmlinterview.com)._

@@ -1,11 +1,12 @@
 # Backtracking interview questions
 
-68 reported coding questions use the backtracking pattern. The 60 most recently reported are listed.
+69 reported coding questions use the backtracking pattern. The 60 most recently reported are listed.
 
 All of them, with filters: [backtracking on Crack ML Interview](https://crackmlinterview.com/topic/backtracking)
 
 | Question | Companies | Difficulty |
 |---|---|---|
+| [All Segmentations of a Pinyin String](https://crackmlinterview.com/problems/2f5ead94-3de3-46c0-b44c-6f415b9f5af4/all-segmentations-of-a-pinyin-string) | Microsoft | ★★★★☆ |
 | [Count Non-Attacking Queen Placements](https://crackmlinterview.com/problems/1fddf1c0-0a89-4211-8922-eb4e1c3a20a3/count-non-attacking-queen-placements) | TikTok | ★★★★☆ |
 | [Count All Tic-Tac-Toe Game Sequences](https://crackmlinterview.com/problems/edc77f54-31f5-4e93-935a-42b8dd6fd0b9/count-all-tic-tac-toe-game-sequences) | Decagon | ★★★☆☆ |
 | [Maximum Characters in a Unique-Letter Word Subset](https://crackmlinterview.com/problems/a604b49c-9595-4363-914a-e0264ca9c791/maximum-characters-in-a-unique-letter-word-subset) | Meta | ★★★☆☆ |
@@ -65,6 +66,5 @@ All of them, with filters: [backtracking on Crack ML Interview](https://crackmli
 | [Maximum Reward Path Through a Grid](https://crackmlinterview.com/problems/d1bb455b-4d5d-473f-bda0-ddab7ae9fbc1/maximum-reward-path-through-a-grid) | Meta | ★★★☆☆ |
 | [Letter Combinations of a Phone Number](https://crackmlinterview.com/problems/46e777a9-bc4f-4475-b2f2-8cddf1d42608/letter-combinations-of-a-phone-number) | Uber | ★★★☆☆ |
 | [Find All Dictionary Words in a Letter Grid](https://crackmlinterview.com/problems/14ec01c8-730e-432c-ab42-3bef50307085/find-all-dictionary-words-in-a-letter-grid) | Uber | ★★★★☆ |
-| [Word Search in a 2-D Grid](https://crackmlinterview.com/problems/6a826872-da8a-4360-9803-c32bbb10dfbc/word-search-in-a-2-d-grid) | Snowflake | ★★★☆☆ |
 
 _Part of [ML Interview Trends](../README.md). Practise these with solutions on [Crack ML Interview](https://crackmlinterview.com)._

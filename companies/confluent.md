@@ -1,11 +1,13 @@
 # Confluent interview questions
 
-19 questions reported from Confluent interviews, newest report first. Mix: Coding 17, System Design 2.
+21 questions reported from Confluent interviews, newest report first. Mix: Coding 19, System Design 2.
 
 Full list with filters: [Confluent on Crack ML Interview](https://crackmlinterview.com/company/confluent)
 
 | Question | Type | Difficulty | Last reported |
 |---|---|---|---|
+| [Balanced Numbers in a Permutation](https://crackmlinterview.com/problems/ae5191df-8a68-4643-bbda-6d069e7b0bb9/balanced-numbers-in-a-permutation) | Coding | ★★★☆☆ | 2026-11 |
+| [Minimum and Maximum Disk Clustering Cost](https://crackmlinterview.com/problems/88503cdd-ebd4-408b-a821-96c6b0ea40cc/minimum-and-maximum-disk-clustering-cost) | Coding | ★★★★☆ | 2026-11 |
 | [Count Unordered Ways to Reach a Total Weight Using Parts 1 to k](https://crackmlinterview.com/problems/c2f97bf5-5785-416e-b5c8-c2568927a118/count-unordered-ways-to-reach-a-total-weight-using-parts-1-t) | Coding | ★★★☆☆ | 2026-10 |
 | [Pairwise Modulo Checksum: Sum of i mod j + j mod i up to n](https://crackmlinterview.com/problems/126aa5c8-7142-46c6-ae11-f9ac00a32f48/pairwise-modulo-checksum-sum-of-i-mod-j-j-mod-i-up-to-n) | Coding | ★★★☆☆ | 2026-10 |
 | [Sudoku validator and solver](https://crackmlinterview.com/problems/fc389c5a-e443-4e3c-98bf-747adf3f8d22/sudoku-validator-and-solver) | Coding | ★★☆☆☆ | 2026-10 |

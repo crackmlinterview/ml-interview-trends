@@ -6,8 +6,9 @@ All of them, with filters: [heap on Crack ML Interview](https://crackmlinterview
 
 | Question | Companies | Difficulty |
 |---|---|---|
-| [Highest-Bid Campaign Matcher](https://crackmlinterview.com/problems/6b3d9d97-6da3-4682-9889-af20b8c33891/highest-bid-campaign-matcher) | StackAdapt | ★★★☆☆ |
+| [Expanding Tennis Club Court Assignment](https://crackmlinterview.com/problems/18185775-f7f7-4dab-ba16-855541c52bc3/expanding-tennis-club-court-assignment) | Atlassian | ★★★☆☆ |
 | [Weighted-Capacity Cache with a Time-to-Live Follow-up](https://crackmlinterview.com/problems/99ae285d-cf5c-4f36-91d9-acfb0656de1e/weighted-capacity-cache-with-a-time-to-live-follow-up) | Netflix | ★★★☆☆ |
+| [Highest-Bid Campaign Matcher](https://crackmlinterview.com/problems/6b3d9d97-6da3-4682-9889-af20b8c33891/highest-bid-campaign-matcher) | StackAdapt | ★★★☆☆ |
 | [Merge Two Sequences Preserving Each Order](https://crackmlinterview.com/problems/4ce047fd-916c-442e-98db-1802cbf08d78/merge-two-sequences-preserving-each-order) | Google | ★★★☆☆ |
 | [Food Rating System](https://crackmlinterview.com/problems/aed2fabe-9783-4ea5-aa22-890cd8cef884/food-rating-system) | Apple | ★★★☆☆ |
 | [Design an Ad Service That Rotates by Score](https://crackmlinterview.com/problems/073424e5-35fd-4b26-b0e3-0099b0e331d3/design-an-ad-service-that-rotates-by-score) | Google | ★★★☆☆ |
@@ -65,6 +66,5 @@ All of them, with filters: [heap on Crack ML Interview](https://crackmlinterview
 | [Design a Time-based Broadcast Service for Company Subscribers](https://crackmlinterview.com/problems/8ee2e1a9-8e7f-4572-b990-f5a3f56a63f6/design-a-time-based-broadcast-service-for-company-subscriber) | Attentive | ★★★☆☆ |
 | [Implement a Leaderboard System](https://crackmlinterview.com/problems/b11ecad6-224f-494f-a40f-00f1a3074556/implement-a-leaderboard-system) | Anchorage Digital | ★★★☆☆ |
 | [Find the K-th Largest Element in an Array](https://crackmlinterview.com/problems/ba4e1cb6-0a26-499e-bedb-2ff2baed95fc/find-the-k-th-largest-element-in-an-array) | WeRide | ★★★☆☆ |
-| [Mike and Gems](https://crackmlinterview.com/problems/461d8b27-f68b-4f5d-b617-1fb85c9b4ca6/mike-and-gems) | Rubrik | ★★★☆☆ |
 
 _Part of [ML Interview Trends](../README.md). Practise these with solutions on [Crack ML Interview](https://crackmlinterview.com)._

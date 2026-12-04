@@ -1,11 +1,13 @@
 # Dynamic programming interview questions
 
-181 reported coding questions use the dynamic programming pattern. The 60 most recently reported are listed.
+182 reported coding questions use the dynamic programming pattern. The 60 most recently reported are listed.
 
 All of them, with filters: [dynamic programming on Crack ML Interview](https://crackmlinterview.com/topic/dynamic-programming)
 
 | Question | Companies | Difficulty |
 |---|---|---|
+| [All Segmentations of a Pinyin String](https://crackmlinterview.com/problems/2f5ead94-3de3-46c0-b44c-6f415b9f5af4/all-segmentations-of-a-pinyin-string) | Microsoft | ★★★★☆ |
+| [Minimum Conflicts Merging Two Commit Branches](https://crackmlinterview.com/problems/d128161c-4f0d-446c-84aa-34318cddd9b8/minimum-conflicts-merging-two-commit-branches) | Amazon | ★★★★☆ |
 | [Maximum Haul Without Linked Neighbors: Line, Ring and Tree](https://crackmlinterview.com/problems/e0aa9771-afa9-4c2c-ab68-aaa6c7891240/maximum-haul-without-linked-neighbors-line-ring-and-tree) | D. E. Shaw | ★★★☆☆ |
 | [Maximum Subarray Endpoint Score](https://crackmlinterview.com/problems/08c78040-f97e-4a87-85e1-be4635a6b801/maximum-subarray-endpoint-score) | Google | ★★★☆☆ |
 | [Count Perfect Wake Numbers up to N](https://crackmlinterview.com/problems/98417b0d-e197-4322-8812-4d267fcd0e7a/count-perfect-wake-numbers-up-to-n) | Google | ★★★★☆ |
@@ -22,7 +24,6 @@ All of them, with filters: [dynamic programming on Crack ML Interview](https://c
 | [Maximum Alternating Subsequence Sum](https://crackmlinterview.com/problems/f0103f68-d506-4cb0-b1c4-4e442ac893ff/maximum-alternating-subsequence-sum) | Amazon | ★★★☆☆ |
 | [House Robber](https://crackmlinterview.com/problems/e06b87ff-ee14-46d2-b888-8eda372e1883/house-robber) | Amazon | ★★☆☆☆ |
 | [Maximum Profit Within a Budget](https://crackmlinterview.com/problems/da6c2674-dfbf-4b0c-ae0a-b9b869579ad7/maximum-profit-within-a-budget) | Amazon | ★★★☆☆ |
-| [Minimum Conflicts Merging Two Commit Branches](https://crackmlinterview.com/problems/d128161c-4f0d-446c-84aa-34318cddd9b8/minimum-conflicts-merging-two-commit-branches) | Amazon | ★★★★☆ |
 | [Maximum Sum of Non-Overlapping Intervals](https://crackmlinterview.com/problems/ca5c5563-ab85-4dc6-82c6-4ba2447cfff8/maximum-sum-of-non-overlapping-intervals) | Amazon | ★★★★☆ |
 | [Minimum Inefficiency After Filling Wildcards](https://crackmlinterview.com/problems/bb399a6f-c7cb-4413-a410-d4e68999a79f/minimum-inefficiency-after-filling-wildcards) | Amazon | ★★★☆☆ |
 | [Minimum Cost to Buy Books From Both Ends](https://crackmlinterview.com/problems/ba37860a-88d9-45e2-9d79-312471587ac3/minimum-cost-to-buy-books-from-both-ends) | Amazon | ★★★★☆ |
@@ -65,6 +66,5 @@ All of them, with filters: [dynamic programming on Crack ML Interview](https://c
 | [Maximum Cities Visited Traveling West to East with Lexicographic City Names](https://crackmlinterview.com/problems/bb78130d-3182-4818-9dc8-1fc8d54cc1ed/maximum-cities-visited-traveling-west-to-east-with-lexicogra) | Upstart | ★★★☆☆ |
 | [Count Distinct Movement Subsequences on a Number Line](https://crackmlinterview.com/problems/3fb33b36-51db-4769-bf4d-4468c10a35f0/count-distinct-movement-subsequences-on-a-number-line) | Visa | ★★★★☆ |
 | [Longest Vowel Subsequence in Order](https://crackmlinterview.com/problems/23f7eb57-93f5-4b77-bfb6-ab4c96010756/longest-vowel-subsequence-in-order) | UiPath | ★★★☆☆ |
-| [Jump Game](https://crackmlinterview.com/problems/04ec375a-bc51-4eff-95db-845348bcd668/jump-game) | Visa | ★★★☆☆ |
 
 _Part of [ML Interview Trends](../README.md). Practise these with solutions on [Crack ML Interview](https://crackmlinterview.com)._

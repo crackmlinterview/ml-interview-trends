@@ -39,7 +39,7 @@ All of them, with filters: [trie on Crack ML Interview](https://crackmlinterview
 | [Word Index with Exact and Prefix Lookup](https://crackmlinterview.com/problems/a648c240-d355-4d05-a607-6fcc5dde4f2d/word-index-with-exact-and-prefix-lookup) | Apple | ★★★☆☆ |
 | [Review — Token Tagging / Replacement](https://crackmlinterview.com/problems/b10f2ac5-f31c-4d11-b50c-1bd48b959d16/review-token-tagging-replacement) | Airbnb | ★★★☆☆ |
 | [Find All Dictionary Words in a Letter Grid](https://crackmlinterview.com/problems/14ec01c8-730e-432c-ab42-3bef50307085/find-all-dictionary-words-in-a-letter-grid) | Uber | ★★★★☆ |
-| [In-Memory File System](https://crackmlinterview.com/problems/29b24d65-742f-4014-b10d-fd3041664512/in-memory-file-system) | Snowflake | ★★★★☆ |
+| [In-Memory File Tree](https://crackmlinterview.com/problems/29b24d65-742f-4014-b10d-fd3041664512/in-memory-file-tree) | Snowflake | ★★★★☆ |
 | [Service Dependency Impact Propagation](https://crackmlinterview.com/problems/e3e99788-b023-429b-b7c7-e6e860fd0889/service-dependency-impact-propagation) | LinkedIn | ★★★☆☆ |
 | [Shortest Unique Substring](https://crackmlinterview.com/problems/d49b9f9b-842b-45c3-a1b0-b72c2f888c55/shortest-unique-substring) | Affirm | ★★★☆☆ |
 | [Remove Prefix Strings](https://crackmlinterview.com/problems/850fe1d9-305f-44a8-a707-b96aa931e22d/remove-prefix-strings) | Roblox | ★★★☆☆ |

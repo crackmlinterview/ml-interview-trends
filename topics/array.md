@@ -1,11 +1,14 @@
 # Array interview questions
 
-539 reported coding questions use the array pattern. The 60 most recently reported are listed.
+541 reported coding questions use the array pattern. The 60 most recently reported are listed.
 
 All of them, with filters: [array on Crack ML Interview](https://crackmlinterview.com/topic/array)
 
 | Question | Companies | Difficulty |
 |---|---|---|
+| [Longest Window With a Bounded Spread](https://crackmlinterview.com/problems/4b6ed942-bad0-4fdf-b555-7d2fa55e6c72/longest-window-with-a-bounded-spread) | Uber | ★★★☆☆ |
+| [Balanced Numbers in a Permutation](https://crackmlinterview.com/problems/ae5191df-8a68-4643-bbda-6d069e7b0bb9/balanced-numbers-in-a-permutation) | Confluent | ★★★☆☆ |
+| [Minimum and Maximum Disk Clustering Cost](https://crackmlinterview.com/problems/88503cdd-ebd4-408b-a821-96c6b0ea40cc/minimum-and-maximum-disk-clustering-cost) | Confluent | ★★★★☆ |
 | [Maximum Haul Without Linked Neighbors: Line, Ring and Tree](https://crackmlinterview.com/problems/e0aa9771-afa9-4c2c-ab68-aaa6c7891240/maximum-haul-without-linked-neighbors-line-ring-and-tree) | D. E. Shaw | ★★★☆☆ |
 | [K-th Largest Contiguous Segment Sum](https://crackmlinterview.com/problems/b750f569-ee64-4d2f-8b9f-d86b7359cd30/k-th-largest-contiguous-segment-sum) | DRW | ★★★☆☆ |
 | [Maximum Subarray Endpoint Score](https://crackmlinterview.com/problems/08c78040-f97e-4a87-85e1-be4635a6b801/maximum-subarray-endpoint-score) | Google | ★★★☆☆ |
@@ -63,8 +66,5 @@ All of them, with filters: [array on Crack ML Interview](https://crackmlintervie
 | [Keep the First Occurrence of Each Letter](https://crackmlinterview.com/problems/e88c813c-fa96-44b9-a234-47eeb94a4d75/keep-the-first-occurrence-of-each-letter) | Microsoft | ★★☆☆☆ |
 | [Implement Modified Intersection](https://crackmlinterview.com/problems/e7edbb24-73a6-46a1-8c3d-03761591f315/implement-modified-intersection) | Meta | ★★☆☆☆ |
 | [Alternating Direction Height Jump](https://crackmlinterview.com/problems/e5750f88-e5f9-4bac-9022-8ce81568d314/alternating-direction-height-jump) | Verkada | ★★★☆☆ |
-| [Group Students (AS Intern, it may apply to other interns)](https://crackmlinterview.com/problems/e53c02ca-4559-4036-a791-137cdb5feedb/group-students-as-intern-it-may-apply-to-other-interns) | Amazon | ★★★☆☆ |
-| [Citation Problem](https://crackmlinterview.com/problems/d8ab453a-b2e4-49f5-b457-4ee3c2213096/citation-problem) | Harvey | ★★☆☆☆ |
-| [Min Operations to Sort All Packages](https://crackmlinterview.com/problems/d48da3f5-38fc-4b6c-9650-65207f33466c/min-operations-to-sort-all-packages) | Amazon | ★★★☆☆ |
 
 _Part of [ML Interview Trends](../README.md). Practise these with solutions on [Crack ML Interview](https://crackmlinterview.com)._

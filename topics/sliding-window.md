@@ -6,6 +6,7 @@ All of them, with filters: [sliding window on Crack ML Interview](https://crackm
 
 | Question | Companies | Difficulty |
 |---|---|---|
+| [Longest Window With a Bounded Spread](https://crackmlinterview.com/problems/4b6ed942-bad0-4fdf-b555-7d2fa55e6c72/longest-window-with-a-bounded-spread) | Uber | ★★★☆☆ |
 | [Blocking Sliding-Window Rate Limiter](https://crackmlinterview.com/problems/a1bde41d-01a1-4b2c-a6a0-93f8256dc2cd/blocking-sliding-window-rate-limiter) | DRW | ★★★☆☆ |
 | [Rolling VWAP over a Time Window](https://crackmlinterview.com/problems/6b4237ae-7a1f-4c2d-be59-42429876de8a/rolling-vwap-over-a-time-window) | DRW | ★★★☆☆ |
 | [Count Dropped Requests Under Three Rate Limits](https://crackmlinterview.com/problems/fc0c4bde-90e5-4ba4-96b0-d72c48c44968/count-dropped-requests-under-three-rate-limits) | Oracle | ★★★☆☆ |
@@ -65,6 +66,5 @@ All of them, with filters: [sliding window on Crack ML Interview](https://crackm
 | [Smallest Subarray with K Distinct Integers](https://crackmlinterview.com/problems/01e335bd-43a4-4a3a-8908-20e1ccfefbec/smallest-subarray-with-k-distinct-integers) | Adobe | ★★★☆☆ |
 | [Count Number of Nice Subarrays](https://crackmlinterview.com/problems/47838ad4-8375-4776-a919-98ce7f7fa082/count-number-of-nice-subarrays) | ByteDance | ★★★☆☆ |
 | [Two Robots, Two Delivery Blocks: Maximum Total Payment](https://crackmlinterview.com/problems/c31989a9-6ad9-4c93-8f98-6dbcf232ef2f/two-robots-two-delivery-blocks-maximum-total-payment) | Nuro | ★★★☆☆ |
-| [Rate Limiter — Return Dropped Request Times](https://crackmlinterview.com/problems/3bd4f751-de56-4bc4-babe-0ccf7a6dadea/rate-limiter-return-dropped-request-times) | Snowflake | ★★★☆☆ |
 
 _Part of [ML Interview Trends](../README.md). Practise these with solutions on [Crack ML Interview](https://crackmlinterview.com)._

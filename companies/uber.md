@@ -6,6 +6,7 @@ Full list with filters: [Uber on Crack ML Interview](https://crackmlinterview.co
 
 | Question | Type | Difficulty | Last reported |
 |---|---|---|---|
+| [Longest Window With a Bounded Spread](https://crackmlinterview.com/problems/4b6ed942-bad0-4fdf-b555-7d2fa55e6c72/longest-window-with-a-bounded-spread) | Coding | ★★★☆☆ | 2026-12 |
 | [Where to Leverage ML in an End-to-End Task Marketplace](https://crackmlinterview.com/problems/898c615d-dcc6-4ecd-a5a2-7bf8104874f7/where-to-leverage-ml-in-an-end-to-end-task-marketplace) | System Design | ★★★★☆ | 2026-10 |
 | [Find Robot Position from Blocker Distances](https://crackmlinterview.com/problems/4d3b2273-2231-4f3f-bc1c-fcd941efd235/find-robot-position-from-blocker-distances) | Coding | ★★★☆☆ | 2026-10 |
 | [K-th Employee Receiving Data](https://crackmlinterview.com/problems/ca1f7eda-be2d-4b00-ae00-63513b90c686/k-th-employee-receiving-data) | Coding | ★★★☆☆ | 2026-09 |
@@ -57,7 +58,6 @@ Full list with filters: [Uber on Crack ML Interview](https://crackmlinterview.co
 | [Earliest Time to Connect All Riders](https://crackmlinterview.com/problems/3bedeb72-ef05-47f4-9906-7aef119a7fbb/earliest-time-to-connect-all-riders) | Coding | ★★★☆☆ | 2026-05 |
 | [Design a Pickup Area Driver Queue](https://crackmlinterview.com/problems/e12b0b1a-8125-496a-99bb-6b445534f141/design-a-pickup-area-driver-queue) | System Design | ★★★★☆ | 2026-05 |
 | [Seat Assignment Farthest From Neighbors](https://crackmlinterview.com/problems/c499a7d0-c1dc-48f8-8ba2-c163fdb939a7/seat-assignment-farthest-from-neighbors) | Coding | ★★★☆☆ | 2026-05 |
-| [Longest Window With a Bounded Spread](https://crackmlinterview.com/problems/4b6ed942-bad0-4fdf-b555-7d2fa55e6c72/longest-window-with-a-bounded-spread) | Coding | ★★★☆☆ | 2026-05 |
 | [Minimize a Black-Box Convex Function](https://crackmlinterview.com/problems/9dd8cdb5-e072-4ec7-8b66-64857dc4de92/minimize-a-black-box-convex-function) | Coding | ★★★☆☆ | 2026-05 |
 | [Merge Step Functions of (timestamp, value) Pairs](https://crackmlinterview.com/problems/8b149fae-26a5-4667-a177-ea8998e5652b/merge-step-functions-of-timestamp-value-pairs) | Coding | ★★★☆☆ | 2026-05 |
 | [Design Uber Eats Cart and Pricing Engine](https://crackmlinterview.com/problems/fc8a8514-a3ee-48b3-bc86-c780698a9b20/design-uber-eats-cart-and-pricing-engine) | Coding | ★★★★☆ | 2026-05 |

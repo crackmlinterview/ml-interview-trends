@@ -1,11 +1,13 @@
 # Amazon interview questions
 
-504 questions reported from Amazon interviews, newest report first. Mix: Coding 470, System Design 17, Machine Learning 11, Behavioral 6.
+505 questions reported from Amazon interviews, newest report first. Mix: Coding 471, System Design 17, Machine Learning 11, Behavioral 6.
 
 Full list with filters: [Amazon on Crack ML Interview](https://crackmlinterview.com/company/amazon)
 
 | Question | Type | Difficulty | Last reported |
 |---|---|---|---|
+| [Minimum Conflicts Merging Two Commit Branches](https://crackmlinterview.com/problems/d128161c-4f0d-446c-84aa-34318cddd9b8/minimum-conflicts-merging-two-commit-branches) | Coding | ★★★★☆ | 2026-11 |
+| [Debug a Wallet Service's Recurring Payments](https://crackmlinterview.com/problems/4bbaecec-f6ba-47ed-81e4-64c9f836471c/debug-a-wallet-services-recurring-payments) | Coding | ★★★☆☆ | 2026-11 |
 | [Lexicographically Largest Identifier](https://crackmlinterview.com/problems/d5316841-151a-4f84-9a38-a75bc7de8419/lexicographically-largest-identifier) | Coding | ★★★☆☆ | 2026-11 |
 | [Merge Time Intervals From Multiple Detectors](https://crackmlinterview.com/problems/a0c04f41-184d-4d9f-b813-9a46ca85e231/merge-time-intervals-from-multiple-detectors) | Coding | ★★☆☆☆ | 2026-11 |
 | [Clone Linked List with Random and Next Pointers](https://crackmlinterview.com/problems/db28281c-a732-4e32-b60c-ba7984965cde/clone-linked-list-with-random-and-next-pointers) | Coding | ★★★☆☆ | 2026-11 |
@@ -111,7 +113,6 @@ Full list with filters: [Amazon on Crack ML Interview](https://crackmlinterview.
 | [Maximum-Sum Root-to-Leaf Path](https://crackmlinterview.com/problems/d3b31904-3efd-49ff-b1a7-19937b8fe9c2/maximum-sum-root-to-leaf-path) | Coding | ★★★☆☆ | 2026-08 |
 | [Number of Friend Circles](https://crackmlinterview.com/problems/d35c4780-75d4-42d4-923f-4c136884ebcc/number-of-friend-circles) | Coding | ★★★☆☆ | 2026-08 |
 | [Minimum Increment Sum for Non-Decreasing](https://crackmlinterview.com/problems/d2d43cdd-b091-46a3-870d-15aa77f6e831/minimum-increment-sum-for-non-decreasing) | Coding | ★★★☆☆ | 2026-08 |
-| [Minimum Conflicts Merging Two Commit Branches](https://crackmlinterview.com/problems/d128161c-4f0d-446c-84aa-34318cddd9b8/minimum-conflicts-merging-two-commit-branches) | Coding | ★★★★☆ | 2026-08 |
 | [Sum of Distinct Counts Over All Subarrays](https://crackmlinterview.com/problems/cf733377-7a59-475d-b864-116f6c125104/sum-of-distinct-counts-over-all-subarrays) | Coding | ★★★☆☆ | 2026-08 |
 | [Relationship Between Two Tree Nodes](https://crackmlinterview.com/problems/cedd6d33-14ea-4f50-878b-a4e5aa646d1f/relationship-between-two-tree-nodes) | Coding | ★★★☆☆ | 2026-08 |
 | [Least Trucks Under Capacity and Per-Type Limits](https://crackmlinterview.com/problems/ce8404c4-0e82-45f8-ad27-532be70b6796/least-trucks-under-capacity-and-per-type-limits) | Coding | ★★★☆☆ | 2026-08 |
@@ -422,7 +423,7 @@ Full list with filters: [Amazon on Crack ML Interview](https://crackmlinterview.
 | [Implement Scaled Dot-Product Attention](https://crackmlinterview.com/problems/0461d219-5e6f-445d-95a4-87dad80f6cf6/implement-scaled-dot-product-attention) | Coding | ★★★☆☆ | 2026-08 |
 | [Employee Total Cost Calculator with Lookup Tables](https://crackmlinterview.com/problems/d2a62fd1-0b63-48af-90ca-4fc05442d1e5/employee-total-cost-calculator-with-lookup-tables) | Coding | ★★★☆☆ | 2026-07 |
 | [Tell Me About a Time an AI Tool Gave You a Wrong Answer](https://crackmlinterview.com/problems/90e2ff66-6249-46c0-90bc-e08ca82c17aa/tell-me-about-a-time-an-ai-tool-gave-you-a-wrong-answer) | Behavioral | ★★★☆☆ | 2026-07 |
-| [Behavioral: Amazon Leadership Principles Standard Set](https://crackmlinterview.com/problems/5d1a0c1b-4a47-47eb-b525-aec1914ca5d6/behavioral-amazon-leadership-principles-standard-set) | Behavioral | ★★☆☆☆ | 2026-07 |
+| [Behavioral: Leadership Principles Story Set](https://crackmlinterview.com/problems/5d1a0c1b-4a47-47eb-b525-aec1914ca5d6/behavioral-leadership-principles-story-set) | Behavioral | ★★★☆☆ | 2026-07 |
 | [Stocked Fulfillment Centers Within a Route Limit](https://crackmlinterview.com/problems/2bd4f4e7-394b-4b67-a4be-8e5fc8cd050e/stocked-fulfillment-centers-within-a-route-limit) | Coding | ★★★☆☆ | 2026-07 |
 | [Design a Financial Dashboard Backend](https://crackmlinterview.com/problems/049caaf1-9188-4625-8674-624d07e8678f/design-a-financial-dashboard-backend) | System Design | ★★★★☆ | 2026-07 |
 | [MedianFinder: Running Median of a Number Stream](https://crackmlinterview.com/problems/8c903feb-e6eb-4644-9ed6-aee26435b3f4/medianfinder-running-median-of-a-number-stream) | Coding | ★★★★☆ | 2026-07 |
@@ -431,7 +432,7 @@ Full list with filters: [Amazon on Crack ML Interview](https://crackmlinterview.
 | [Minimum Cost Over 0/1/! Subsequence Assignments](https://crackmlinterview.com/problems/f8e30b0b-9b88-4670-823e-3bfbf5c675d0/minimum-cost-over-01-subsequence-assignments) | Coding | ★★★★☆ | 2026-07 |
 | [Minimize GPU Padding When Batching Documents](https://crackmlinterview.com/problems/e7189881-95fd-48f1-adc4-6321e783ff3f/minimize-gpu-padding-when-batching-documents) | Coding | ★★★☆☆ | 2026-07 |
 | [Earliest One-Time Visiting User](https://crackmlinterview.com/problems/ddd0d398-1b34-479c-b07e-cf7d82980686/earliest-one-time-visiting-user) | Coding | ★★★☆☆ | 2026-07 |
-| [Max Money from K Consecutive Bags](https://crackmlinterview.com/problems/846c343d-189f-4dac-a799-76f385c55b12/max-money-from-k-consecutive-bags) | Coding | ★★★☆☆ | 2026-07 |
+| [Richest Window of K Consecutive Positions](https://crackmlinterview.com/problems/846c343d-189f-4dac-a799-76f385c55b12/richest-window-of-k-consecutive-positions) | Coding | ★★★☆☆ | 2026-07 |
 | [Max Equal-Frequency Block Split Per Prefix](https://crackmlinterview.com/problems/474456c5-b901-4e17-a96f-c9f85b6b0bae/max-equal-frequency-block-split-per-prefix) | Coding | ★★★★☆ | 2026-07 |
 | [Core Dump Collection System Design](https://crackmlinterview.com/problems/a7fbc097-471e-4c47-8443-7ce6ebf65f76/core-dump-collection-system-design) | System Design | ★★★★☆ | 2026-07 |
 | [Maximum Concurrent Processes from Intervals](https://crackmlinterview.com/problems/7e899775-5756-40eb-adc5-5bb8c9ea4fa2/maximum-concurrent-processes-from-intervals) | Coding | ★★★☆☆ | 2026-07 |
@@ -441,7 +442,7 @@ Full list with filters: [Amazon on Crack ML Interview](https://crackmlinterview.
 | [Services Affected by a Shutdown](https://crackmlinterview.com/problems/030663c2-00e9-4b73-9cef-938a6d288125/services-affected-by-a-shutdown) | Coding | ★★☆☆☆ | 2026-06 |
 | [Drone Delivery on a Hub Ring — Minimum Travel](https://crackmlinterview.com/problems/da6457dd-f7d6-426c-8d43-c33ef0c83556/drone-delivery-on-a-hub-ring-minimum-travel) | Coding | ★★☆☆☆ | 2026-06 |
 | [Fix the Bugs in a Loan Ledger](https://crackmlinterview.com/problems/d50e4182-400e-4d92-86a5-18cbbebf3685/fix-the-bugs-in-a-loan-ledger) | Coding | ★★★☆☆ | 2026-06 |
-| [LLM conceptual questions](https://crackmlinterview.com/problems/4db8ca5d-8e8a-4748-8a16-1b96d560a19b/llm-conceptual-questions) | Machine Learning | ★★★☆☆ | 2026-06 |
+| [Transformer Fundamentals: Attention, Positions and Normalization](https://crackmlinterview.com/problems/4db8ca5d-8e8a-4748-8a16-1b96d560a19b/transformer-fundamentals-attention-positions-and-normalizati) | Machine Learning | ★★★☆☆ | 2026-06 |
 | [Inventory Allocation by Bid Priority](https://crackmlinterview.com/problems/8bab5701-0583-4d61-86fb-19b2fc0eb28d/inventory-allocation-by-bid-priority) | Coding | ★★★☆☆ | 2026-06 |
 | [Org-Chart Salary Aggregation](https://crackmlinterview.com/problems/bca40b54-4afa-45df-a0fb-5134bfdbdd3c/org-chart-salary-aggregation) | Coding | ★★★☆☆ | 2026-06 |
 | [Find Conflicting Events](https://crackmlinterview.com/problems/41ee2d8a-e429-4e3f-8f8a-41ed4a1c61d2/find-conflicting-events) | Coding | ★★★☆☆ | 2026-06 |

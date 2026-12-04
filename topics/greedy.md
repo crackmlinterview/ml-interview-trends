@@ -1,11 +1,12 @@
 # Greedy interview questions
 
-356 reported coding questions use the greedy pattern. The 60 most recently reported are listed.
+357 reported coding questions use the greedy pattern. The 60 most recently reported are listed.
 
 All of them, with filters: [greedy on Crack ML Interview](https://crackmlinterview.com/topic/greedy)
 
 | Question | Companies | Difficulty |
 |---|---|---|
+| [Minimum and Maximum Disk Clustering Cost](https://crackmlinterview.com/problems/88503cdd-ebd4-408b-a821-96c6b0ea40cc/minimum-and-maximum-disk-clustering-cost) | Confluent | ★★★★☆ |
 | [Can All Tasks Meet Their Deadlines](https://crackmlinterview.com/problems/d0ad17a1-3413-4ade-a9f2-08ee9622dd77/can-all-tasks-meet-their-deadlines) | D. E. Shaw | ★★★☆☆ |
 | [Lexicographically Largest Identifier](https://crackmlinterview.com/problems/d5316841-151a-4f84-9a38-a75bc7de8419/lexicographically-largest-identifier) | Amazon | ★★★☆☆ |
 | [Merge Time Intervals From Multiple Detectors](https://crackmlinterview.com/problems/a0c04f41-184d-4d9f-b813-9a46ca85e231/merge-time-intervals-from-multiple-detectors) | Amazon | ★★☆☆☆ |
@@ -65,6 +66,5 @@ All of them, with filters: [greedy on Crack ML Interview](https://crackmlintervi
 | [Minimum Dock Bays for On-Time Unloading](https://crackmlinterview.com/problems/e17647d5-83e5-4c48-9334-2033d7ed4790/minimum-dock-bays-for-on-time-unloading) | Amazon | ★★★★☆ |
 | [Minimum Sum of Paired Absolute Differences](https://crackmlinterview.com/problems/dfadf88d-326e-42a2-936f-075517da8346/minimum-sum-of-paired-absolute-differences) | Amazon | ★★☆☆☆ |
 | [Longest Even-Sum Subsequence](https://crackmlinterview.com/problems/de8ec753-4747-43c6-8ee9-ad5cefa4b059/longest-even-sum-subsequence) | Amazon | ★★☆☆☆ |
-| [Index Permutation Maximizing Weighted Sum](https://crackmlinterview.com/problems/d6591ea6-912c-435b-8def-ce315ac33060/index-permutation-maximizing-weighted-sum) | Amazon | ★★★☆☆ |
 
 _Part of [ML Interview Trends](../README.md). Practise these with solutions on [Crack ML Interview](https://crackmlinterview.com)._

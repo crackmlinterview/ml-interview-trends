@@ -19,7 +19,7 @@ Full list with filters: [DoorDash on Crack ML Interview](https://crackmlintervie
 | [AI Code Craft Challenge: Delayed-Delivery Workflow Engine](https://crackmlinterview.com/problems/f5e6dab0-cbc2-4e9c-af5c-1f5afd8c9081/ai-code-craft-challenge-delayed-delivery-workflow-engine) | Coding | ★★★☆☆ | 2026-07 |
 | [Resolving a Disagreement with a Teammate](https://crackmlinterview.com/problems/eba0c3ba-ebc9-4ace-84e3-a7a291b32b9e/resolving-a-disagreement-with-a-teammate) | Behavioral | ★★★☆☆ | 2026-07 |
 | [Experiment Design for a Marketplace Ranking Model](https://crackmlinterview.com/problems/8d7f4458-f65b-4436-9150-9b300bc30891/experiment-design-for-a-marketplace-ranking-model) | Machine Learning | ★★★★☆ | 2026-07 |
-| [ML System Design: Restaurant / Store Recommendation](https://crackmlinterview.com/problems/5d9bd864-7a7d-4940-bd42-ffc646e696ca/ml-system-design-restaurant-store-recommendation) | System Design | ★★★★☆ | 2026-07 |
+| [ML System Design: Restaurant and Store Recommendation](https://crackmlinterview.com/problems/5d9bd864-7a7d-4940-bd42-ffc646e696ca/ml-system-design-restaurant-and-store-recommendation) | System Design | ★★★★☆ | 2026-07 |
 | [Code Craft: Dasher Pay](https://crackmlinterview.com/problems/7bb25fe6-6b14-4a6f-9c2f-abe4937ee01c/code-craft-dasher-pay) | Coding | ★★★☆☆ | 2026-06 |
 | [Consistent-Hash Order Router with Virtual Nodes](https://crackmlinterview.com/problems/2fc22486-fb14-4cfa-b7df-d939319a9b42/consistent-hash-order-router-with-virtual-nodes) | Coding | ★★★☆☆ | 2026-06 |
 | [Code Craft: Validate Cart](https://crackmlinterview.com/problems/3c939409-417c-4c20-9602-b2aef5d8e4a2/code-craft-validate-cart) | Coding | ★★★☆☆ | 2026-06 |

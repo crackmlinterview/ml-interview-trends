@@ -4,15 +4,15 @@ Reported questions grouped by the pattern they use, newest first. Each link open
 
 | Pattern | Questions |
 |---|---:|
-| [Array](array.md) | 539 |
+| [Array](array.md) | 541 |
 | [String](string.md) | 466 |
 | [Hashmap](hashmap.md) | 386 |
-| [Greedy](greedy.md) | 356 |
-| [Sorting](sorting.md) | 291 |
+| [Greedy](greedy.md) | 357 |
+| [Sorting](sorting.md) | 293 |
 | [Graph](graph.md) | 198 |
 | [Dfs](dfs.md) | 186 |
-| [Bfs](bfs.md) | 157 |
-| [Dynamic programming](dynamic-programming.md) | 181 |
+| [Bfs](bfs.md) | 158 |
+| [Dynamic programming](dynamic-programming.md) | 182 |
 | [Two pointer](two-pointer.md) | 161 |
 | [Heap](heap.md) | 141 |
 | [Tree](tree.md) | 120 |
@@ -23,7 +23,7 @@ Reported questions grouped by the pattern they use, newest first. Each link open
 | [Intervals](intervals.md) | 100 |
 | [Stack](stack.md) | 81 |
 | [Linked list](linked-list.md) | 70 |
-| [Backtracking](backtracking.md) | 68 |
+| [Backtracking](backtracking.md) | 69 |
 | [Union find](union-find.md) | 45 |
 | [Trie](trie.md) | 41 |
 | [Topological sort](topological-sort.md) | 37 |

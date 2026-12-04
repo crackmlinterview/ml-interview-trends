@@ -1,11 +1,13 @@
 # Microsoft interview questions
 
-67 questions reported from Microsoft interviews, newest report first. Mix: Coding 50, System Design 9, Behavioral 4, Machine Learning 4.
+69 questions reported from Microsoft interviews, newest report first. Mix: Coding 52, System Design 9, Behavioral 4, Machine Learning 4.
 
 Full list with filters: [Microsoft on Crack ML Interview](https://crackmlinterview.com/company/microsoft)
 
 | Question | Type | Difficulty | Last reported |
 |---|---|---|---|
+| [Consistent A/B Experiment Assignment Across Replicas](https://crackmlinterview.com/problems/4325b039-6121-43b4-880c-b9173e84fcfc/consistent-ab-experiment-assignment-across-replicas) | Coding | ★★★☆☆ | 2026-11 |
+| [All Segmentations of a Pinyin String](https://crackmlinterview.com/problems/2f5ead94-3de3-46c0-b44c-6f415b9f5af4/all-segmentations-of-a-pinyin-string) | Coding | ★★★★☆ | 2026-11 |
 | [Minutes Until Every Fresh Cell Spoils](https://crackmlinterview.com/problems/d10e6c52-de58-4c09-84bb-b03a34144a5d/minutes-until-every-fresh-cell-spoils) | Coding | ★★★☆☆ | 2026-11 |
 | [Count Subarrays with Equal Even and Odd Counts](https://crackmlinterview.com/problems/421aa211-a7e2-4b81-b07a-6cf216b09b17/count-subarrays-with-equal-even-and-odd-counts) | Coding | ★★★☆☆ | 2026-11 |
 | [Maximum Valid Team of Overlapping Employees](https://crackmlinterview.com/problems/f117b9eb-40d9-477b-ac5c-e8a98a6984b2/maximum-valid-team-of-overlapping-employees) | Coding | ★★★☆☆ | 2026-11 |
@@ -38,8 +40,8 @@ Full list with filters: [Microsoft on Crack ML Interview](https://crackmlintervi
 | [15-Puzzle Minimum Moves (BFS)](https://crackmlinterview.com/problems/7da6859c-c051-4367-a7ce-aa3afcc59e2b/15-puzzle-minimum-moves-bfs) | Coding | ★★★☆☆ | 2026-07 |
 | [Design Search Autocomplete / Typeahead](https://crackmlinterview.com/problems/237d4fba-7e64-46f0-9822-ef2cc19ef1fa/design-search-autocomplete-typeahead) | System Design | ★★★★☆ | 2026-07 |
 | [Parking Lot Object-Oriented Design](https://crackmlinterview.com/problems/a64c6112-687c-49d6-9b5a-64858efc5418/parking-lot-object-oriented-design) | System Design | ★★★☆☆ | 2026-06 |
-| [Design a URL Shortener (TinyURL)](https://crackmlinterview.com/problems/aee90214-231e-4591-8288-1c90665ac4b6/design-a-url-shortener-tinyurl) | System Design | ★★★★☆ | 2026-06 |
-| [LLM conceptual questions](https://crackmlinterview.com/problems/4db8ca5d-8e8a-4748-8a16-1b96d560a19b/llm-conceptual-questions) | Machine Learning | ★★★☆☆ | 2026-06 |
+| [Design a URL Shortener](https://crackmlinterview.com/problems/aee90214-231e-4591-8288-1c90665ac4b6/design-a-url-shortener) | System Design | ★★★★☆ | 2026-06 |
+| [Transformer Fundamentals: Attention, Positions and Normalization](https://crackmlinterview.com/problems/4db8ca5d-8e8a-4748-8a16-1b96d560a19b/transformer-fundamentals-attention-positions-and-normalizati) | Machine Learning | ★★★☆☆ | 2026-06 |
 | [Design a Todo-List Full-Stack Service](https://crackmlinterview.com/problems/6526fc53-f94b-4bf1-aaee-a134886c8963/design-a-todo-list-full-stack-service) | System Design | ★★★☆☆ | 2026-06 |
 | [Walk Me Through a Project You Owned End to End](https://crackmlinterview.com/problems/77ccd8a5-df60-4ede-995c-2833b6832865/walk-me-through-a-project-you-owned-end-to-end) | Behavioral | ★★★☆☆ | 2026-06 |
 | [In-Memory SQL Engine with CSV Parser](https://crackmlinterview.com/problems/ae6304c4-ea6e-46d1-82e9-de6609cf0801/in-memory-sql-engine-with-csv-parser) | Coding | ★★★★☆ | 2026-05 |

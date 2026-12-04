@@ -31,7 +31,7 @@ Full list with filters: [Capital One on Crack ML Interview](https://crackmlinter
 | [Longest Same-Character Run](https://crackmlinterview.com/problems/4e102b29-955c-49c5-9690-e2bb2a9eb840/longest-same-character-run) | Coding | ★☆☆☆☆ | 2026-05 |
 | [Wheat Harvest Case: Field Order, Harvest Day and Storage](https://crackmlinterview.com/problems/d7c9d824-4be3-45ad-951b-b5348eb2e73d/wheat-harvest-case-field-order-harvest-day-and-storage) | Machine Learning | ★★★☆☆ | 2026-05 |
 | [Amusement Park Profitability Case](https://crackmlinterview.com/problems/40109fb7-0219-4f46-a5dc-c57e7e73f62d/amusement-park-profitability-case) | Machine Learning | ★★★☆☆ | 2026-05 |
-| [Behavioral Stories for Change, Conflict, and Growth](https://crackmlinterview.com/problems/1af2d8d7-d14f-43a1-85e4-31c807bf9d3b/behavioral-stories-for-change-conflict-and-growth) | Behavioral | ★★★☆☆ | 2026-05 |
+| [Adapting a Project When Its Priorities Change](https://crackmlinterview.com/problems/1af2d8d7-d14f-43a1-85e4-31c807bf9d3b/adapting-a-project-when-its-priorities-change) | Behavioral | ★★★☆☆ | 2026-05 |
 | [Tetris-Style Figure Placement](https://crackmlinterview.com/problems/b334a731-e23f-458c-85fa-c85d8fb728ff/tetris-style-figure-placement) | Coding | ★★★☆☆ | 2026-04 |
 | [Repeated Leading-Nonzero Prefix Subtraction](https://crackmlinterview.com/problems/846cca0e-4cae-4166-8811-7dfbb0683ca2/repeated-leading-nonzero-prefix-subtraction) | Coding | ★★☆☆☆ | 2026-04 |
 | [Minimum Increments to Form a Consecutive Run](https://crackmlinterview.com/problems/6a4bfb2a-97d7-42f4-8e57-934a171a8639/minimum-increments-to-form-a-consecutive-run) | Coding | ★★★☆☆ | 2026-04 |
@@ -58,6 +58,6 @@ Full list with filters: [Capital One on Crack ML Interview](https://crackmlinter
 | [Maximum Value of an Expression Read Along a Grid Path](https://crackmlinterview.com/problems/21fe1828-2dd5-408e-add1-d31cd2976075/maximum-value-of-an-expression-read-along-a-grid-path) | Coding | ★★★☆☆ | 2026-01 |
 | [Minutes Since Nearest Train Departure](https://crackmlinterview.com/problems/0ffbf861-b3c4-4264-8e34-d3f51a88fb8f/minutes-since-nearest-train-departure) | Coding | ★★☆☆☆ | 2026-01 |
 | [Design Capital One's Online Banking Application](https://crackmlinterview.com/problems/6534c1f3-8188-48b6-87a6-804bff9c42a5/design-capital-ones-online-banking-application) | System Design | ★★★★☆ | 2026-01 |
-| [Applied Research Panel: Project Deep-Dive](https://crackmlinterview.com/problems/cbb97a3f-0bea-41da-8af5-2b91e160f0b4/applied-research-panel-project-deep-dive) | Machine Learning | ★★★★☆ | 2026-01 |
+| [Research Project Deep-Dive](https://crackmlinterview.com/problems/cbb97a3f-0bea-41da-8af5-2b91e160f0b4/research-project-deep-dive) | Machine Learning | ★★★☆☆ | 2026-01 |
 | [Simultaneous Color Elimination with Column Gravity](https://crackmlinterview.com/problems/05244d89-df07-44a9-8422-d398e05cc58b/simultaneous-color-elimination-with-column-gravity) | Coding | ★★★☆☆ | 2026-01 |
 | [Code Review of a Four-Stage Data Pipeline](https://crackmlinterview.com/problems/aadc4a9e-446a-4a58-89ca-25a77c12c7b3/code-review-of-a-four-stage-data-pipeline) | Coding | ★★☆☆☆ | 2026-01 |

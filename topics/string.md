@@ -6,6 +6,7 @@ All of them, with filters: [string on Crack ML Interview](https://crackmlintervi
 
 | Question | Companies | Difficulty |
 |---|---|---|
+| [Minimum Conflicts Merging Two Commit Branches](https://crackmlinterview.com/problems/d128161c-4f0d-446c-84aa-34318cddd9b8/minimum-conflicts-merging-two-commit-branches) | Amazon | ★★★★☆ |
 | [Lexicographically Largest Identifier](https://crackmlinterview.com/problems/d5316841-151a-4f84-9a38-a75bc7de8419/lexicographically-largest-identifier) | Amazon | ★★★☆☆ |
 | [Text Highlighting / Citation Tagging](https://crackmlinterview.com/problems/8c4d7b77-f519-433c-8007-f278a994281b/text-highlighting-citation-tagging) | Harvey | ★★★☆☆ |
 | [Format an Integer with Thousands Separators](https://crackmlinterview.com/problems/f6ac7fec-54ab-4656-9461-61e64dd70267/format-an-integer-with-thousands-separators) | Hudson River Trading | ★★☆☆☆ |
@@ -65,6 +66,5 @@ All of them, with filters: [string on Crack ML Interview](https://crackmlintervi
 | [Valid Number String Parsing](https://crackmlinterview.com/problems/f6955d4b-f1b7-4992-a4f6-5dcb8b93710c/valid-number-string-parsing) | Meta | ★★★☆☆ |
 | [Word Container with Prefix Membership Queries](https://crackmlinterview.com/problems/6ff64002-11ff-4b66-98dc-f10bbffce0ca/word-container-with-prefix-membership-queries) | Meta | ★★★☆☆ |
 | [Evaluate an Arithmetic Expression Without Parentheses](https://crackmlinterview.com/problems/61221e7d-3d44-431a-b622-1607fe96ad0b/evaluate-an-arithmetic-expression-without-parentheses) | Meta | ★★★☆☆ |
-| [Find a String Containing Another as Substring](https://crackmlinterview.com/problems/5df7ce37-bcd7-4cb5-b782-dbefc02bcd0a/find-a-string-containing-another-as-substring) | Meta | ★★☆☆☆ |
 
 _Part of [ML Interview Trends](../README.md). Practise these with solutions on [Crack ML Interview](https://crackmlinterview.com)._

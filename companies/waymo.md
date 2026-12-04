@@ -1,11 +1,12 @@
 # Waymo interview questions
 
-38 questions reported from Waymo interviews, newest report first. Mix: Coding 32, System Design 3, Machine Learning 2, Mobile Engineering 1.
+39 questions reported from Waymo interviews, newest report first. Mix: Coding 33, System Design 3, Machine Learning 2, Mobile Engineering 1.
 
 Full list with filters: [Waymo on Crack ML Interview](https://crackmlinterview.com/company/waymo)
 
 | Question | Type | Difficulty | Last reported |
 |---|---|---|---|
+| [Discounted Returns and the REINFORCE Loss in NumPy](https://crackmlinterview.com/problems/a7d8b5b1-0ff3-4c13-b1eb-4bd1f1d8656d/discounted-returns-and-the-reinforce-loss-in-numpy) | Coding | ★★★☆☆ | 2026-11 |
 | [Build an Arithmetic Expression to Reach a Target](https://crackmlinterview.com/problems/a8247120-71b9-45a9-ba63-dd476a6b5f3e/build-an-arithmetic-expression-to-reach-a-target) | Coding | ★★★☆☆ | 2026-07 |
 | [Minimum Instructions to Reach a Target Position](https://crackmlinterview.com/problems/befcf4bf-d52d-4189-b08c-bf02f1312a6a/minimum-instructions-to-reach-a-target-position) | Coding | ★★★★☆ | 2026-07 |
 | [Implement Max Pooling with Argmax Coordinates](https://crackmlinterview.com/problems/d4ae6ce4-919b-4ef5-abec-caebdbe4dffa/implement-max-pooling-with-argmax-coordinates) | Coding | ★★★☆☆ | 2026-07 |

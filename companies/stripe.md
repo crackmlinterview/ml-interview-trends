@@ -6,6 +6,7 @@ Full list with filters: [Stripe on Crack ML Interview](https://crackmlinterview.
 
 | Question | Type | Difficulty | Last reported |
 |---|---|---|---|
+| [Request Routing System (Haversine Distance)](https://crackmlinterview.com/problems/0155415e-9c15-4c54-97cc-609524ceaa57/request-routing-system-haversine-distance) | Coding | ★★★☆☆ | 2026-11 |
 | [Merchant Payout Schedule with Hold Days](https://crackmlinterview.com/problems/62661c2a-9125-4cc3-a871-d591ad0ef612/merchant-payout-schedule-with-hold-days) | Coding | ★★☆☆☆ | 2026-11 |
 | [Boolean Rule Parser and Evaluator](https://crackmlinterview.com/problems/a87ddda1-7f3a-4153-b151-0330e0fc7a27/boolean-rule-parser-and-evaluator) | Coding | ★★★★☆ | 2026-07 |
 | [Debugging: CSV Parser Quote Handling](https://crackmlinterview.com/problems/9a9c4540-69b6-4dd7-914a-13f6d3d6c1fe/debugging-csv-parser-quote-handling) | Coding | ★★★☆☆ | 2026-07 |
@@ -23,7 +24,6 @@ Full list with filters: [Stripe on Crack ML Interview](https://crackmlinterview.
 | [Design an ML Fraud Detection System](https://crackmlinterview.com/problems/4ad7b95a-129f-4421-ae3e-2e219e59c214/design-an-ml-fraud-detection-system) | System Design | ★★★★☆ | 2026-05 |
 | [Request Replay Integration Round](https://crackmlinterview.com/problems/0be3473e-e2c2-4821-bfa7-5e21ce503ee4/request-replay-integration-round) | Coding | ★★★☆☆ | 2026-05 |
 | [Reviewer Assignment via Git Diff and CSV Owners](https://crackmlinterview.com/problems/aca7efd8-696b-41e7-83e9-3ab8b24e7676/reviewer-assignment-via-git-diff-and-csv-owners) | Coding | ★★★☆☆ | 2026-05 |
-| [Request Routing System (Haversine Distance)](https://crackmlinterview.com/problems/0155415e-9c15-4c54-97cc-609524ceaa57/request-routing-system-haversine-distance) | Coding | ★★★☆☆ | 2026-05 |
 | [Account Balance Manager](https://crackmlinterview.com/problems/6aada66e-6b28-46d8-8822-0b56cc3633b5/account-balance-manager) | Coding | ★★★☆☆ | 2026-05 |
 | [Payment Reconciliation - Transaction Matching](https://crackmlinterview.com/problems/13681b12-e4c6-458f-9188-1337f9f030e3/payment-reconciliation-transaction-matching) | Coding | ★★★☆☆ | 2026-05 |
 | [Colander Validation Debugging Round](https://crackmlinterview.com/problems/018ac3ec-99a8-4d94-8020-af514eb7b2cd/colander-validation-debugging-round) | Coding | ★★★★☆ | 2026-05 |

@@ -6,6 +6,7 @@ All of them, with filters: [intervals on Crack ML Interview](https://crackmlinte
 
 | Question | Companies | Difficulty |
 |---|---|---|
+| [Expanding Tennis Club Court Assignment](https://crackmlinterview.com/problems/18185775-f7f7-4dab-ba16-855541c52bc3/expanding-tennis-club-court-assignment) | Atlassian | ★★★☆☆ |
 | [Group Activity Timestamps into Consecutive-Day Intervals](https://crackmlinterview.com/problems/af47b4a7-fe48-4db9-87af-387875b6ba3c/group-activity-timestamps-into-consecutive-day-intervals) | Duolingo | ★★★☆☆ |
 | [Text Highlighting / Citation Tagging](https://crackmlinterview.com/problems/8c4d7b77-f519-433c-8007-f278a994281b/text-highlighting-citation-tagging) | Harvey | ★★★☆☆ |
 | [Merge Time Intervals From Multiple Detectors](https://crackmlinterview.com/problems/a0c04f41-184d-4d9f-b813-9a46ca85e231/merge-time-intervals-from-multiple-detectors) | Amazon | ★★☆☆☆ |
@@ -65,6 +66,5 @@ All of them, with filters: [intervals on Crack ML Interview](https://crackmlinte
 | [Minimum Meetings to Cancel to Remove Overlaps](https://crackmlinterview.com/problems/11cce81f-6986-4d18-b199-c2b697c38bd4/minimum-meetings-to-cancel-to-remove-overlaps) | Maven Clinic | ★★★☆☆ |
 | [Consolidate Overlapping On-Call Rotations](https://crackmlinterview.com/problems/d72792e5-a62e-443a-be83-d96ecada0bb9/consolidate-overlapping-on-call-rotations) | Google | ★★★☆☆ |
 | [Exclusive Time of Functions](https://crackmlinterview.com/problems/b09eee9a-2985-4b82-a558-155a78e96c91/exclusive-time-of-functions) | Uber | ★★★☆☆ |
-| [Merge Intervals](https://crackmlinterview.com/problems/14102df0-e82d-4e08-87e9-b6fdb5cade22/merge-intervals) | Roblox, FurtherAI | ★★★☆☆ |
 
 _Part of [ML Interview Trends](../README.md). Practise these with solutions on [Crack ML Interview](https://crackmlinterview.com)._

@@ -6,9 +6,9 @@ All of them, with filters: [oop design on Crack ML Interview](https://crackmlint
 
 | Question | Companies | Difficulty |
 |---|---|---|
-| [Expense Rules Engine (Extensible)](https://crackmlinterview.com/problems/be4ae463-ce04-4dc0-a314-8f9af023022c/expense-rules-engine-extensible) | Rippling | ★★★★☆ |
-| [Design an Amazon Locker System](https://crackmlinterview.com/problems/74b11d95-6165-4889-8aaf-1def59da7f54/design-an-amazon-locker-system) | Amazon | ★★★☆☆ |
 | [Tennis Match Scoring](https://crackmlinterview.com/problems/526cfba7-7630-4bf7-b61e-f97828c1b355/tennis-match-scoring) | Reddit | ★★★☆☆ |
+| [Configurable Expense Policy Rules Engine](https://crackmlinterview.com/problems/be4ae463-ce04-4dc0-a314-8f9af023022c/configurable-expense-policy-rules-engine) | Rippling | ★★★☆☆ |
+| [Design an Amazon Locker System](https://crackmlinterview.com/problems/74b11d95-6165-4889-8aaf-1def59da7f54/design-an-amazon-locker-system) | Amazon | ★★★☆☆ |
 | [Memory Allocator](https://crackmlinterview.com/problems/fe8b36e9-64fc-45f9-9ce5-b30db73e60bc/memory-allocator) | OpenAI | ★★★☆☆ |
 | [Design a Queue - Implementation Trade-offs](https://crackmlinterview.com/problems/ddcfd8a2-9d30-437a-9151-36be88820861/design-a-queue-implementation-trade-offs) | Optiver | ★★☆☆☆ |
 | [Thread-Safe Buy/Sell Without Overselling](https://crackmlinterview.com/problems/d4914381-6f6f-46ff-a495-f8c3e135fb05/thread-safe-buysell-without-overselling) | Optiver | ★★★☆☆ |

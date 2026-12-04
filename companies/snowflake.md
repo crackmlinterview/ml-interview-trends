@@ -78,7 +78,7 @@ Full list with filters: [Snowflake on Crack ML Interview](https://crackmlintervi
 | [Running Median of an Integer Stream](https://crackmlinterview.com/problems/e5aa00dc-1aa7-447c-8eca-016fd773d45b/running-median-of-an-integer-stream) | Coding | ★★★★☆ | 2026-01 |
 | [Distance to the Nearest Zero in a Binary Grid](https://crackmlinterview.com/problems/96783161-6d0f-4a6e-973e-c549e49e9f03/distance-to-the-nearest-zero-in-a-binary-grid) | Coding | ★★★☆☆ | 2025-12 |
 | [Design an ACL Authorization Service](https://crackmlinterview.com/problems/2c303e45-ef3d-44d7-8239-a4a782079dc3/design-an-acl-authorization-service) | System Design | ★★★★☆ | 2025-12 |
-| [In-Memory File System](https://crackmlinterview.com/problems/29b24d65-742f-4014-b10d-fd3041664512/in-memory-file-system) | Coding | ★★★★☆ | 2025-12 |
+| [In-Memory File Tree](https://crackmlinterview.com/problems/29b24d65-742f-4014-b10d-fd3041664512/in-memory-file-tree) | Coding | ★★★★☆ | 2025-12 |
 | [Longest Path of Equal Values in a Binary Tree](https://crackmlinterview.com/problems/590c021c-3e9c-4c4c-8d12-17587debfd5e/longest-path-of-equal-values-in-a-binary-tree) | Coding | ★★★☆☆ | 2025-12 |
 | [Valid Parentheses](https://crackmlinterview.com/problems/c1e19aa3-5e30-455a-b2bb-583a321ffb69/valid-parentheses) | Coding | ★☆☆☆☆ | 2025-12 |
 | [Deep Copy of a Linked List with Random Links](https://crackmlinterview.com/problems/20add273-d1fd-4928-a732-1e7b72bc5e2a/deep-copy-of-a-linked-list-with-random-links) | Coding | ★★★☆☆ | 2025-12 |

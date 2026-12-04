@@ -34,7 +34,7 @@ Full list with filters: [Apple on Crack ML Interview](https://crackmlinterview.c
 | [Balanced Brackets Check](https://crackmlinterview.com/problems/12d8b309-adeb-4b99-a647-161f8adfd671/balanced-brackets-check) | Coding | ★★☆☆☆ | 2026-07 |
 | [Behavioral: Reprioritizing Work Across Teams](https://crackmlinterview.com/problems/0805d201-cf88-414d-8f58-7d6cb8b7b3eb/behavioral-reprioritizing-work-across-teams) | Behavioral | ★★★☆☆ | 2026-07 |
 | [Design an Agentic Question-Answering Service over PDF Documents](https://crackmlinterview.com/problems/05b4e955-f691-4a02-a1ee-af8a348d056f/design-an-agentic-question-answering-service-over-pdf-docume) | Machine Learning | ★★★★☆ | 2026-06 |
-| [LLM conceptual questions](https://crackmlinterview.com/problems/4db8ca5d-8e8a-4748-8a16-1b96d560a19b/llm-conceptual-questions) | Machine Learning | ★★★☆☆ | 2026-06 |
+| [Transformer Fundamentals: Attention, Positions and Normalization](https://crackmlinterview.com/problems/4db8ca5d-8e8a-4748-8a16-1b96d560a19b/transformer-fundamentals-attention-positions-and-normalizati) | Machine Learning | ★★★☆☆ | 2026-06 |
 | [Tree Column Order with Row and Value Tie-Breaks](https://crackmlinterview.com/problems/f5b528aa-2c91-4355-ba82-3113ef87e3b0/tree-column-order-with-row-and-value-tie-breaks) | Coding | ★★★★☆ | 2026-06 |
 | [Design a Real-Time Log Processing System](https://crackmlinterview.com/problems/2ce7f441-bc9c-4506-a46f-c0c6079749fd/design-a-real-time-log-processing-system) | System Design | ★★★★☆ | 2026-06 |
 | [Hotel Booking System OOD with Concurrency](https://crackmlinterview.com/problems/24c49b6c-9002-4c0d-bade-823d75a5ad1e/hotel-booking-system-ood-with-concurrency) | Coding | ★★★☆☆ | 2026-06 |
@@ -45,7 +45,7 @@ Full list with filters: [Apple on Crack ML Interview](https://crackmlinterview.c
 | [Diagnose a CTR Drop After a Ranking Model Launch](https://crackmlinterview.com/problems/f840b06f-1b1f-4690-889e-30872a6a962d/diagnose-a-ctr-drop-after-a-ranking-model-launch) | Machine Learning | ★★★☆☆ | 2026-06 |
 | [Design a ChatGPT-like Conversational AI System](https://crackmlinterview.com/problems/455d16ed-498e-4321-81bb-89f923ac54d3/design-a-chatgpt-like-conversational-ai-system) | System Design | ★★★★☆ | 2026-06 |
 | [Happy Number](https://crackmlinterview.com/problems/b2424494-be3b-4e0e-90ec-ebd087335416/happy-number) | Coding | ★★☆☆☆ | 2026-05 |
-| [Design and Implement a HashMap from Scratch](https://crackmlinterview.com/problems/8bb02cd7-01b1-4c78-b9df-278310329322/design-and-implement-a-hashmap-from-scratch) | Coding | ★★★☆☆ | 2026-05 |
+| [Implement a Resizable Hash Map](https://crackmlinterview.com/problems/8bb02cd7-01b1-4c78-b9df-278310329322/implement-a-resizable-hash-map) | Coding | ★★★☆☆ | 2026-05 |
 | [Reconstruct Itinerary](https://crackmlinterview.com/problems/49709220-b320-43f7-bb33-b19b3ea7abc9/reconstruct-itinerary) | Coding | ★★★★☆ | 2026-05 |
 | [Rotate Image 90 Degrees In Place](https://crackmlinterview.com/problems/ba8d7800-fbc8-4dd0-bc88-b8dafe31192a/rotate-image-90-degrees-in-place) | Coding | ★★★☆☆ | 2026-05 |
 | [Kubernetes Service Filter and Dependency Chain](https://crackmlinterview.com/problems/40fdf05f-747f-468e-93d9-6f885746382f/kubernetes-service-filter-and-dependency-chain) | Coding | ★★★☆☆ | 2026-05 |
@@ -66,7 +66,7 @@ Full list with filters: [Apple on Crack ML Interview](https://crackmlinterview.c
 | [Longest Rise-and-Fall Subarray](https://crackmlinterview.com/problems/e453837c-661d-4774-9dd5-b90f208733ac/longest-rise-and-fall-subarray) | Coding | ★★★☆☆ | 2026-03 |
 | [Number of Islands](https://crackmlinterview.com/problems/e6450e23-de53-43a5-8025-aff813c5556c/number-of-islands) | Coding | ★★★☆☆ | 2026-03 |
 | [Query Image Similarity Search](https://crackmlinterview.com/problems/f6db7e85-f054-4508-a3ef-34ea37ec7f2e/query-image-similarity-search) | Coding | ★★★☆☆ | 2026-03 |
-| [Design Siri's Grounded Response Generation](https://crackmlinterview.com/problems/56a133cc-9404-4c57-b10b-af0101f8a899/design-siris-grounded-response-generation) | System Design | ★★★★☆ | 2026-03 |
+| [Design Grounded Response Generation for a Voice Assistant](https://crackmlinterview.com/problems/56a133cc-9404-4c57-b10b-af0101f8a899/design-grounded-response-generation-for-a-voice-assistant) | System Design | ★★★★☆ | 2026-03 |
 | [K-Means Clustering from Scratch](https://crackmlinterview.com/problems/c39c9cbf-9a10-4050-927b-b7d869ba19f4/k-means-clustering-from-scratch) | Coding | ★★★☆☆ | 2026-03 |
 | [Completing All Courses with Prerequisites](https://crackmlinterview.com/problems/7c675b09-494f-492e-b67d-02e39bab8155/completing-all-courses-with-prerequisites) | Coding | ★★★☆☆ | 2026-03 |
 | [Weighted Random Load Balancer](https://crackmlinterview.com/problems/273939d7-f763-43c1-ad4c-32274187d446/weighted-random-load-balancer) | Coding | ★★★☆☆ | 2026-03 |
@@ -81,8 +81,8 @@ Full list with filters: [Apple on Crack ML Interview](https://crackmlinterview.c
 | [U-Net Configuration and Output Size Under Valid Padding](https://crackmlinterview.com/problems/d0cb6458-ac63-4449-9a3b-98c4df2d0f4b/u-net-configuration-and-output-size-under-valid-padding) | Coding | ★★☆☆☆ | 2026-02 |
 | [Remove One Edge to Restore a Tree](https://crackmlinterview.com/problems/7effeb21-909d-4492-a521-75978827fa52/remove-one-edge-to-restore-a-tree) | Coding | ★★★☆☆ | 2026-02 |
 | [Expand a Nested Repeat Encoding](https://crackmlinterview.com/problems/43cd8edd-c150-4ef1-b4fd-f9f07b742ad9/expand-a-nested-repeat-encoding) | Coding | ★★★☆☆ | 2026-02 |
-| [Dedupe Unsorted Array (Three Variants)](https://crackmlinterview.com/problems/ffb81be6-02ad-4222-8df5-63edd343b941/dedupe-unsorted-array-three-variants) | Coding | ★★★☆☆ | 2026-02 |
-| [Find Median via Count Oracles](https://crackmlinterview.com/problems/9a003bce-3ede-4f4a-bb49-0f522f567855/find-median-via-count-oracles) | Coding | ★★★★☆ | 2026-02 |
+| [Deduplicate an Unsorted Array In Place](https://crackmlinterview.com/problems/ffb81be6-02ad-4222-8df5-63edd343b941/deduplicate-an-unsorted-array-in-place) | Coding | ★★★☆☆ | 2026-02 |
+| [Find Median via Count Oracles](https://crackmlinterview.com/problems/9a003bce-3ede-4f4a-bb49-0f522f567855/find-median-via-count-oracles) | Coding | ★★★☆☆ | 2026-02 |
 | [Combine Overlapping Ranges](https://crackmlinterview.com/problems/006ab3f6-215e-4616-a50c-feacec55a8e5/combine-overlapping-ranges) | Coding | ★★★☆☆ | 2026-02 |
 | [Zero Out Duplicates and Sort Without Native Sort](https://crackmlinterview.com/problems/ba840208-bd9e-4570-8dcf-477bd3fdf1a0/zero-out-duplicates-and-sort-without-native-sort) | Coding | ★★☆☆☆ | 2026-02 |
 | [Lazy Sorted-Order Iterator over a Binary Search Tree](https://crackmlinterview.com/problems/029372bd-24b3-446c-9322-2151e16dd4e9/lazy-sorted-order-iterator-over-a-binary-search-tree) | Coding | ★★★☆☆ | 2026-01 |

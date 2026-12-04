@@ -6,12 +6,12 @@ Full list with filters: [Atlassian on Crack ML Interview](https://crackmlintervi
 
 | Question | Type | Difficulty | Last reported |
 |---|---|---|---|
+| [Expanding Tennis Club Court Assignment](https://crackmlinterview.com/problems/18185775-f7f7-4dab-ba16-855541c52bc3/expanding-tennis-club-court-assignment) | Coding | ★★★☆☆ | 2026-12 |
 | [Atlassian Values and Management Rounds](https://crackmlinterview.com/problems/5ac76132-7827-4184-a7cc-5f6440e170d1/atlassian-values-and-management-rounds) | Machine Learning | ★★★☆☆ | 2026-04 |
 | [Popularity Tracker with Constant-Time Most Popular](https://crackmlinterview.com/problems/395e8392-5115-46a4-adb7-4d023abe03c5/popularity-tracker-with-constant-time-most-popular) | Coding | ★★★★☆ | 2026-04 |
 | [Middleware Router Wildcards and Path Params](https://crackmlinterview.com/problems/2862d325-73c5-4321-9dad-708c73de5e61/middleware-router-wildcards-and-path-params) | Coding | ★★★☆☆ | 2026-04 |
 | [Image Link Crawler Service](https://crackmlinterview.com/problems/071272db-c5b0-4aca-9f68-b40c0d5facc3/image-link-crawler-service) | System Design | ★★★☆☆ | 2026-04 |
 | [RAG Search Augmentation and Internal Chatbot](https://crackmlinterview.com/problems/86ea8e9b-da93-4145-9763-8b533b5317f6/rag-search-augmentation-and-internal-chatbot) | System Design | ★★★☆☆ | 2026-02 |
-| [Expanding Tennis Club Court Assignment](https://crackmlinterview.com/problems/18185775-f7f7-4dab-ba16-855541c52bc3/expanding-tennis-club-court-assignment) | Coding | ★★★☆☆ | 2026-02 |
 | [Agent Rating Average Ranking](https://crackmlinterview.com/problems/4022a49b-2786-47cf-87ad-705d099adb8d/agent-rating-average-ranking) | Coding | ★★★☆☆ | 2026-02 |
 | [Tagging System REST API](https://crackmlinterview.com/problems/013c9649-6e68-45fa-b589-652ec6cd05ed/tagging-system-rest-api) | System Design | ★★★☆☆ | 2026-02 |
 | [Org Tree Lowest Common Department](https://crackmlinterview.com/problems/9b2dc4f4-37d8-4f70-a0fd-efa1f27d3555/org-tree-lowest-common-department) | Coding | ★★★☆☆ | 2026-02 |

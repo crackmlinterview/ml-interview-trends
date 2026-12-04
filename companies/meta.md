@@ -85,7 +85,7 @@ Full list with filters: [Meta on Crack ML Interview](https://crackmlinterview.co
 | [Scaled Dot-Product Attention with Masking](https://crackmlinterview.com/problems/c08e95df-1566-4f5c-90ef-3c2a22ddd224/scaled-dot-product-attention-with-masking) | Coding | ★★★☆☆ | 2026-06 |
 | [K-Means vs Gaussian Mixture Models](https://crackmlinterview.com/problems/70a8d3e8-6f60-46dc-86eb-1fc96582aee2/k-means-vs-gaussian-mixture-models) | Machine Learning | ★★★☆☆ | 2026-06 |
 | [Shortest Window Containing All Required Characters](https://crackmlinterview.com/problems/d5e3b348-56b2-4be2-85bf-b8ce3addca79/shortest-window-containing-all-required-characters) | Coding | ★★★★☆ | 2026-06 |
-| [LLM conceptual questions](https://crackmlinterview.com/problems/4db8ca5d-8e8a-4748-8a16-1b96d560a19b/llm-conceptual-questions) | Machine Learning | ★★★☆☆ | 2026-06 |
+| [Transformer Fundamentals: Attention, Positions and Normalization](https://crackmlinterview.com/problems/4db8ca5d-8e8a-4748-8a16-1b96d560a19b/transformer-fundamentals-attention-positions-and-normalizati) | Machine Learning | ★★★☆☆ | 2026-06 |
 | [Evaluate Arithmetic Expression With Parentheses](https://crackmlinterview.com/problems/f3a11b17-b411-44e0-a6c0-b54d1e1c0d46/evaluate-arithmetic-expression-with-parentheses) | Coding | ★★★★☆ | 2026-06 |
 | [Compiler Time and Memory Cost](https://crackmlinterview.com/problems/e7bd0b4e-6eba-46c7-975f-dd07125068ca/compiler-time-and-memory-cost) | Machine Learning | ★★★☆☆ | 2026-06 |
 | [Shortest Unique Prefix](https://crackmlinterview.com/problems/b95bbcda-f040-46e7-b6d7-0479d0f2c215/shortest-unique-prefix) | Coding | ★★★☆☆ | 2026-06 |
@@ -95,12 +95,12 @@ Full list with filters: [Meta on Crack ML Interview](https://crackmlinterview.co
 | [Find a String Containing Another as a Substring](https://crackmlinterview.com/problems/6f072326-58e8-420e-bd76-1fd0dc7c9621/find-a-string-containing-another-as-a-substring) | Coding | ★★☆☆☆ | 2026-06 |
 | [Card Game: Clear Triples Summing to 15](https://crackmlinterview.com/problems/4c7be581-3f7e-4fcf-8ba6-378217085e7e/card-game-clear-triples-summing-to-15) | Coding | ★★★☆☆ | 2026-06 |
 | [Design an Ads Ranking System with Calibrated Predictions](https://crackmlinterview.com/problems/db799455-d6db-4ca8-8517-b0d54972301f/design-an-ads-ranking-system-with-calibrated-predictions) | System Design | ★★★★★ | 2026-05 |
-| [AI Coding: Maze Solver (BFS to Keys/Doors to Bombs)](https://crackmlinterview.com/problems/d0bf8831-89fb-4be6-8320-1c89f3388072/ai-coding-maze-solver-bfs-to-keysdoors-to-bombs) | Coding | ★★★★☆ | 2026-05 |
+| [Shortest Path Through a Maze with Keys and Doors](https://crackmlinterview.com/problems/d0bf8831-89fb-4be6-8320-1c89f3388072/shortest-path-through-a-maze-with-keys-and-doors) | Coding | ★★★★☆ | 2026-05 |
 | [Designing YouTube](https://crackmlinterview.com/problems/e3f78d3c-86e5-426f-858c-8ce03cf55fd0/designing-youtube) | System Design | ★★★★☆ | 2026-05 |
 | [CodeSignal OA — Banking System (Progressive OOD)](https://crackmlinterview.com/problems/baac7b52-9fa7-47a1-872c-befa953bf4cd/codesignal-oa-banking-system-progressive-ood) | Coding | ★★★★☆ | 2026-05 |
 | [Tell Me About a Time You Handled an Ambiguous Goal](https://crackmlinterview.com/problems/8e3fca92-de67-48ec-85d9-164918d76612/tell-me-about-a-time-you-handled-an-ambiguous-goal) | Behavioral | ★★★☆☆ | 2026-05 |
 | [Numeric Literal Checker](https://crackmlinterview.com/problems/40e072d8-8e65-425b-8643-ac566652a45f/numeric-literal-checker) | Coding | ★★★★☆ | 2026-05 |
-| [Group Anagrams](https://crackmlinterview.com/problems/8d3ccddf-5a3e-43f9-8e44-b9208db88ad0/group-anagrams) | Coding | ★★☆☆☆ | 2026-05 |
+| [Cluster Words with the Same Letters](https://crackmlinterview.com/problems/8d3ccddf-5a3e-43f9-8e44-b9208db88ad0/cluster-words-with-the-same-letters) | Coding | ★★★☆☆ | 2026-05 |
 | [Design an LLM-Agent System for Automation (Ticket Triage / Code Review)](https://crackmlinterview.com/problems/a508626c-bec1-4176-89f5-e30e7f8dfc16/design-an-llm-agent-system-for-automation-ticket-triage-code) | System Design | ★★★★☆ | 2026-05 |
 | [Count Subarrays With a Target Sum](https://crackmlinterview.com/problems/e7e76f1a-0dea-44bc-a82f-4fc7d452d469/count-subarrays-with-a-target-sum) | Coding | ★★★☆☆ | 2026-04 |
 | [Design Image Copyright-Violation Detection](https://crackmlinterview.com/problems/cd946f78-d9c4-4fda-9748-726d7d901a4f/design-image-copyright-violation-detection) | System Design | ★★★★☆ | 2026-04 |
@@ -111,12 +111,12 @@ Full list with filters: [Meta on Crack ML Interview](https://crackmlinterview.co
 | [Derive Alphabet Order from Sorted Words](https://crackmlinterview.com/problems/df81dba4-6094-4732-b14b-46bc39a11cc4/derive-alphabet-order-from-sorted-words) | Coding | ★★★★☆ | 2026-04 |
 | [Compiler Cost Estimator for Three-Address Code](https://crackmlinterview.com/problems/23b289bc-c523-47e4-a146-ec0dc11ef433/compiler-cost-estimator-for-three-address-code) | Coding | ★★☆☆☆ | 2026-04 |
 | [Choosing a Decoding Strategy for a Production Chat Assistant](https://crackmlinterview.com/problems/d1355235-2633-4773-8d70-fbe5e0333b14/choosing-a-decoding-strategy-for-a-production-chat-assistant) | Machine Learning | ★★★☆☆ | 2026-04 |
-| [Dinosaur Speed: Time-Window Sensor Pairing](https://crackmlinterview.com/problems/481c166d-6126-4da1-917a-37b40061306d/dinosaur-speed-time-window-sensor-pairing) | Coding | ★★★☆☆ | 2026-04 |
+| [Pair Crossings at Two Sensor Lines](https://crackmlinterview.com/problems/481c166d-6126-4da1-917a-37b40061306d/pair-crossings-at-two-sensor-lines) | Coding | ★★★☆☆ | 2026-04 |
 | [Longest Path in a Tree](https://crackmlinterview.com/problems/3f8d7a5d-937f-4249-be1c-fec14bf26147/longest-path-in-a-tree) | Coding | ★★★☆☆ | 2026-04 |
 | [Diagnose Failing Order Submissions on a Linux Server](https://crackmlinterview.com/problems/be493d09-c710-49a0-99d6-02ce81c43d93/diagnose-failing-order-submissions-on-a-linux-server) | Machine Learning | ★★★☆☆ | 2026-03 |
 | [Maximum Reward Path Through a Grid](https://crackmlinterview.com/problems/d1bb455b-4d5d-473f-bda0-ddab7ae9fbc1/maximum-reward-path-through-a-grid) | Coding | ★★★☆☆ | 2026-03 |
 | [Design a Top-K trending items service](https://crackmlinterview.com/problems/992f0fd9-7c85-43cc-a9fe-88bab5116db9/design-a-top-k-trending-items-service) | System Design | ★★★★☆ | 2026-03 |
-| [Longest Consecutive Sequence](https://crackmlinterview.com/problems/0465a509-c909-4182-91de-87eb843737b9/longest-consecutive-sequence) | Coding | ★★★☆☆ | 2026-03 |
+| [Longest Run of Consecutive Integers](https://crackmlinterview.com/problems/0465a509-c909-4182-91de-87eb843737b9/longest-run-of-consecutive-integers) | Coding | ★★★☆☆ | 2026-03 |
 | [Content Moderation Scorer with Redaction](https://crackmlinterview.com/problems/c70cb7d4-e75f-4aca-a6d2-ec755e346d61/content-moderation-scorer-with-redaction) | Coding | ★★☆☆☆ | 2026-02 |
 | [Fixed-Capacity Cache with Least-Recently-Used Eviction](https://crackmlinterview.com/problems/7d01888c-37a5-4d42-ade2-4b2af69ade6a/fixed-capacity-cache-with-least-recently-used-eviction) | Coding | ★★★☆☆ | 2026-01 |
 | [Longest Repeating Character Replacement](https://crackmlinterview.com/problems/da4bf373-eea7-4a95-9bee-d9e5bed44d39/longest-repeating-character-replacement) | Coding | ★★★☆☆ | 2026-01 |

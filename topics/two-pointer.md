@@ -6,6 +6,7 @@ All of them, with filters: [two pointer on Crack ML Interview](https://crackmlin
 
 | Question | Companies | Difficulty |
 |---|---|---|
+| [Longest Window With a Bounded Spread](https://crackmlinterview.com/problems/4b6ed942-bad0-4fdf-b555-7d2fa55e6c72/longest-window-with-a-bounded-spread) | Uber | ★★★☆☆ |
 | [Compare Concatenations of Two String Lists](https://crackmlinterview.com/problems/6ae570f7-4ec0-4e32-a3b2-a7384be07469/compare-concatenations-of-two-string-lists) | Meta | ★★☆☆☆ |
 | [Find Ideal Camping Days](https://crackmlinterview.com/problems/fa1ee793-609e-4363-9d00-0ab93eb7113c/find-ideal-camping-days) | Amazon | ★★★☆☆ |
 | [Count Pairs Within Threshold](https://crackmlinterview.com/problems/f83c01c6-dc1b-4a91-b8ed-d17ad1d69422/count-pairs-within-threshold) | Amazon | ★★☆☆☆ |
@@ -65,6 +66,5 @@ All of them, with filters: [two pointer on Crack ML Interview](https://crackmlin
 | [Minimum Boys to Seat Next to Every Girl](https://crackmlinterview.com/problems/0dedc4b7-4315-4794-9ad1-81e720c907ba/minimum-boys-to-seat-next-to-every-girl) | Guidewire | ★★★☆☆ |
 | [From Right to Left Monotone Stack](https://crackmlinterview.com/problems/b99c902a-313d-47b8-926b-dac88dbfdf16/from-right-to-left-monotone-stack) | GE Healthcare | ★★☆☆☆ |
 | [Minimum Length Subarray With Sum at Least K](https://crackmlinterview.com/problems/c137365f-7ba6-40c7-b34d-26534897534c/minimum-length-subarray-with-sum-at-least-k) | DocuSign | ★★★☆☆ |
-| [Two Sum](https://crackmlinterview.com/problems/2d21ece4-40a1-458c-8400-cc972c9d4a5d/two-sum) | eBay | ★★☆☆☆ |
 
 _Part of [ML Interview Trends](../README.md). Practise these with solutions on [Crack ML Interview](https://crackmlinterview.com)._

@@ -6,6 +6,7 @@ All of them, with filters: [dfs on Crack ML Interview](https://crackmlinterview.
 
 | Question | Companies | Difficulty |
 |---|---|---|
+| [Spreadsheet / Formula Engine](https://crackmlinterview.com/problems/7d218098-caef-4008-97a6-77f1f0d6787c/spreadsheet-formula-engine) | Harvey | ★★★☆☆ |
 | [Shortest Distance Between Two Pins via Shared Boards](https://crackmlinterview.com/problems/a5294be6-0d9a-42d4-9868-35a263619a29/shortest-distance-between-two-pins-via-shared-boards) | Pinterest | ★★★☆☆ |
 | [Prioritized Task Listing with Sub-task Ordering](https://crackmlinterview.com/problems/e32d82cc-0434-4055-a64d-2917fb4d8f36/prioritized-task-listing-with-sub-task-ordering) | Meta | ★★★☆☆ |
 | [Maximum Area of an Island in a Grid](https://crackmlinterview.com/problems/2f8d9993-ef7a-4199-be86-10f31bd80634/maximum-area-of-an-island-in-a-grid) | Flexport | ★★★☆☆ |
@@ -65,6 +66,5 @@ All of them, with filters: [dfs on Crack ML Interview](https://crackmlinterview.
 | [Black and White Chess Largest Connected Region](https://crackmlinterview.com/problems/ad97e7c8-c0d5-4427-a6b1-b150a17d8577/black-and-white-chess-largest-connected-region) | Hudson River Trading | ★★★☆☆ |
 | [Find Largest House Area](https://crackmlinterview.com/problems/aa382671-3200-48e7-8742-35039caa6621/find-largest-house-area) | HSBC | ★★☆☆☆ |
 | [Word Path in a Letter Grid](https://crackmlinterview.com/problems/8f272bac-ba10-42b2-8841-85c72e37d65f/word-path-in-a-letter-grid) | Glean | ★★★☆☆ |
-| [Root-to-Leaf Path Sum and All Matching Paths](https://crackmlinterview.com/problems/8886efb2-0756-47e4-857d-7bd65c79b43c/root-to-leaf-path-sum-and-all-matching-paths) | Hudson River Trading | ★★★☆☆ |
 
 _Part of [ML Interview Trends](../README.md). Practise these with solutions on [Crack ML Interview](https://crackmlinterview.com)._
